@@ -1,4 +1,5 @@
 import { FaMars, FaVenus } from "react-icons/fa";
+import puppyVideoPoster from "../../assets/aria_puppy.webp";
 
 export default function PuppyCard({ puppy, darkMode }) {
   const isReserved = puppy.reserved === true;
@@ -28,7 +29,8 @@ export default function PuppyCard({ puppy, darkMode }) {
           muted
           playsInline
           controls
-          preload="metadata"
+          preload="none"
+          poster={puppy.poster || puppyVideoPoster}
         />
       ) : (
         <div

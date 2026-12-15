@@ -20,9 +20,21 @@ const galleryImages = [
 ];
 
 const galleryVideos = [
-  { src: egonFourMonthsVideo, title: "Egon Imperius Casa di Andrey" },
-  { src: ariaVideo, title: "Aria Casa di Andrey" },
-  { src: titanNovaPlayVideo, title: "Titan and Nova playing" },
+  {
+    src: egonFourMonthsVideo,
+    title: "Egon Imperius Casa di Andrey",
+    poster: puppyImage,
+  },
+  {
+    src: ariaVideo,
+    title: "Aria Casa di Andrey",
+    poster: ariaAdamExhibitionImage,
+  },
+  {
+    src: titanNovaPlayVideo,
+    title: "Titan and Nova playing",
+    poster: puppyImage,
+  },
 ];
 
 export default function Gallery() {
@@ -142,7 +154,8 @@ export default function Gallery() {
                 controls
                 muted
                 playsInline
-                preload="metadata"
+                preload="none"
+                poster={video.poster}
               />
               <figcaption>{video.title}</figcaption>
             </figure>

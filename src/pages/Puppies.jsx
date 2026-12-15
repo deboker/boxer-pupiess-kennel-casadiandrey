@@ -16,8 +16,9 @@ import titoSittingPoseVideo from "../assets/tito_sitting_pose.mp4";
 import titoLeashWalkTrainingVideo from "../assets/tito_leache_walk_traning.mp4";
 import titoTeethVideo from "../assets/tito_teath.mp4";
 import titoTeethNineMonthsVideo from "../assets/tito-teath-9-months.mp4";
+import titoWalkingNineMonthsVideo from "../assets/TITO-walkig-s.mp4";
 import titanChairRelaxImage from "../assets/titan_chair_relax.jpeg";
-import erosTitanFeaturedPoster from "../assets/SCR-20261012-jlox.jpeg";
+import erosTitanFeaturedPoster from "../assets/SCR-20261012-jlox.webp";
 import { kennelInfo } from "../data/kennel";
 import { currentPuppies, sevenWeekPuppies } from "../data/puppies";
 
@@ -36,6 +37,12 @@ export default function Puppies() {
     {
       src: puppyMeetingImage,
       alt: "Casa di Andrey Boxer puppy family moment",
+    },
+    {
+      type: "video",
+      src: titoWalkingNineMonthsVideo,
+      alt: "Eros Titan Casa di Andrey walking at nine months",
+      date: "9.12.2026",
     },
     {
       type: "video",
@@ -169,7 +176,7 @@ export default function Puppies() {
               controls
               muted
               playsInline
-              preload="metadata"
+              preload="none"
               poster={erosTitanFeaturedPoster}
             />
           </div>
@@ -201,8 +208,8 @@ export default function Puppies() {
                     src={image.src}
                     muted
                     playsInline
-                    preload="metadata"
-                    poster={image.poster}
+                    preload="none"
+                    poster={image.poster || puppyMeetingImage}
                   />
                 ) : (
                   <img src={image.src} alt={image.alt} loading="lazy" />
@@ -235,6 +242,8 @@ export default function Puppies() {
               controls
               autoPlay
               playsInline
+              preload="none"
+              poster={selectedImage.poster || puppyMeetingImage}
               onClick={(event) => event.stopPropagation()}
             />
           ) : (
@@ -294,7 +303,8 @@ export default function Puppies() {
                 controls
                 muted
                 playsInline
-                preload="metadata"
+                preload="none"
+                poster={puppy.poster || puppyMeetingImage}
               />
               <div>
                 <span>{puppy.weekGroup}</span>

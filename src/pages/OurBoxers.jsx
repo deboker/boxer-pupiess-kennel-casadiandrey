@@ -4,6 +4,7 @@ import ariaImage from "../assets/aria_08.01.2024.webp";
 import elysiaVideo from "../assets/nova_head_all_sides.mp4";
 import litterAMeetingImage from "../assets/cartier&free.jpg";
 import litterEMeetingImage from "../assets/aria-vlajko-meet-new.webp";
+import elysiaPoster from "../assets/nova_cda_portret.webp";
 
 const calculateAge = (birthDate) => {
   if (!birthDate) return null;
@@ -113,7 +114,8 @@ export default function OurBoxers() {
                 controls
                 muted
                 playsInline
-                preload="metadata"
+                preload="none"
+                poster={elysiaPoster}
               />
             ) : (
               <img src={dog.image} alt={dog.alt} loading="lazy" />

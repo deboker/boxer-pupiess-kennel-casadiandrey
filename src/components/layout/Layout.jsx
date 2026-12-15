@@ -26,6 +26,19 @@ export default function Layout() {
   const isHome = location.pathname === "/";
 
   useEffect(() => {
+    const pauseOtherVideos = (event) => {
+      if (!(event.target instanceof HTMLVideoElement)) return;
+
+      document.querySelectorAll("video").forEach((video) => {
+        if (video !== event.target && !video.paused) video.pause();
+      });
+    };
+
+    document.addEventListener("play", pauseOtherVideos, true);
+    return () => document.removeEventListener("play", pauseOtherVideos, true);
+  }, []);
+
+  useEffect(() => {
     const elements = Array.from(document.querySelectorAll(revealSelector));
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
