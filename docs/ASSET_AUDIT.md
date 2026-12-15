@@ -1,18 +1,19 @@
 # Casa di Andrey Asset Audit
 
-Generated during Phase 1 cleanup and updated during Phase 2. No original assets were
-deleted or destructively optimized.
+Generated during Phase 1 cleanup and updated during the dependency and media
+security review. No original assets were deleted.
 
-## Phase 2 media loading update
+## Production media update
 
-The videos remain in `src/assets/` for this GitHub publish to avoid adding a
-second duplicate copy of every large MP4. The redesigned components now avoid
-autoplay and use `preload="metadata"` or `preload="none"` so media is less
-aggressive in the browser.
+The videos remain in `src/assets/` to avoid adding a second duplicate copy of
+every MP4. Components avoid background autoplay and use `preload="metadata"` or
+`preload="none"` so media loading remains controlled.
 
-The large files listed below still need manual compression/transcoding before
-launch. A later phase can move optimized versions to `public/` or external media
-hosting/CDN.
+All MP4 assets were validated as H.264/YUV420p with AAC audio where present and
+rewritten with the MP4 index at the beginning of the file (`faststart`). Clips
+above 3.5 Mbps were transcoded to a production-oriented H.264 stream capped at
+approximately 2.5 Mbps. The final tracked set was reduced from approximately
+383 MB to 180 MB and passed frame-by-frame decode validation.
 
 ## Video assets
 
@@ -23,14 +24,15 @@ hosting/CDN.
 | `src/assets/egon_7weeks.mp4` | 4.4M | `sevenWeekPuppies` data, Egon Imperius card |
 | `src/assets/nova_7weeks.mp4` | 5.1M | `sevenWeekPuppies` data, Elysia Nova card |
 | `src/assets/magnus_7weeks.mp4` | 5.3M | `sevenWeekPuppies` data, Eros Magnus card |
-| `src/assets/titan_8weeks.mp4` | 18M | `eightWeekPuppies` data, Eros Titan 8-week card |
-| `src/assets/video_3.mp4` | 19M | `litters` data, litter update clip 3 |
-| `src/assets/video_1.mp4` | 21M | `litters` data, litter update clip 1 |
-| `src/assets/video_2.mp4` | 27M | `litters` data, litter update clip 2 |
-| `src/assets/egon_8weeks.mp4` | 29M | `eightWeekPuppies` data, Egon Imperius 8-week card |
-| `src/assets/aurora_8weeks.mp4` | 31M | `eightWeekPuppies` data, Eos Aurora 8-week card |
-| `src/assets/magnus_8weeks.mp4` | 34M | `eightWeekPuppies` data, Eros Magnus 8-week card |
-| `src/assets/nova_8weeks.mp4` | 46M | `eightWeekPuppies` data, Elysia Nova 8-week card |
+| `src/assets/tito-teath-9-months.mp4` | 5.1M | Eros Titan gallery update dated 9 December 2026 |
+| `src/assets/titan_8weeks.mp4` | 6.1M | `eightWeekPuppies` data, Eros Titan 8-week card |
+| `src/assets/video_3.mp4` | 7.9M | `litters` data, litter update clip 3 |
+| `src/assets/magnus_8weeks.mp4` | 8.4M | `eightWeekPuppies` data, Eros Magnus 8-week card |
+| `src/assets/egon_8weeks.mp4` | 8.5M | `eightWeekPuppies` data, Egon Imperius 8-week card |
+| `src/assets/video_1.mp4` | 9.0M | `litters` data, litter update clip 1 |
+| `src/assets/aurora_8weeks.mp4` | 9.7M | `eightWeekPuppies` data, Eos Aurora 8-week card |
+| `src/assets/video_2.mp4` | 11.6M | `litters` data, litter update clip 2 |
+| `src/assets/nova_8weeks.mp4` | 11.9M | `eightWeekPuppies` data, Elysia Nova 8-week card |
 | `src/assets/aurora_5weeks.mp4` | 1.8M | Probable unused older puppy clip |
 | `src/assets/egon_5weeks.mp4` | 1.8M | Probable unused older puppy clip |
 | `src/assets/magnus_5weeks.mp4` | 1.9M | Probable unused older puppy clip |
@@ -78,8 +80,8 @@ hosting/CDN.
 
 ## Recommendations for a later phase
 
-- Do not bundle large videos through JavaScript imports long term. Move optimized video files to `public/` or external media hosting/CDN and reference them by URL.
-- Compress/transcode the 8-week videos and litter update clips before redesign launch. The current largest file is `nova_8weeks.mp4` at 46M.
+- Consider moving video delivery to a media CDN if traffic grows; the current
+  files are optimized and kept locally for the existing deployment model.
 - Confirm whether unused 5-week clips and unused dog photos should become gallery/archive content before deleting anything.
 - Keep only one copy of duplicated manifest icons and social images after confirming deployment paths.
 - Replace the unused `React-icon.svg` starter asset if confirmed unnecessary.

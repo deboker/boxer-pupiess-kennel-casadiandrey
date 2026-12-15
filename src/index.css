@@ -2464,4 +2464,14 @@ a.preview-item:hover {
   .form-grid {
     grid-template-columns: 1fr;
   }
+
+  .puppy-available-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 420px) {
+  .puppy-available-gallery {
+    grid-template-columns: 1fr;
+  }
 }

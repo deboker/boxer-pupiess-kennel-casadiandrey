@@ -15,6 +15,7 @@ import titanChairSitVideo from "../assets/titan_chair_sit.mp4";
 import titoSittingPoseVideo from "../assets/tito_sitting_pose.mp4";
 import titoLeashWalkTrainingVideo from "../assets/tito_leache_walk_traning.mp4";
 import titoTeethVideo from "../assets/tito_teath.mp4";
+import titoTeethNineMonthsVideo from "../assets/tito-teath-9-months.mp4";
 import titanChairRelaxImage from "../assets/titan_chair_relax.jpeg";
 import erosTitanFeaturedPoster from "../assets/SCR-20261012-jlox.jpeg";
 import { kennelInfo } from "../data/kennel";
@@ -35,6 +36,12 @@ export default function Puppies() {
     {
       src: puppyMeetingImage,
       alt: "Casa di Andrey Boxer puppy family moment",
+    },
+    {
+      type: "video",
+      src: titoTeethNineMonthsVideo,
+      alt: "Eros Titan Casa di Andrey teeth at nine months",
+      date: "9.12.2026",
     },
     {
       type: "video",
@@ -142,15 +149,15 @@ export default function Puppies() {
         <section className="section puppy-available-feature" id="eros-titan">
           <div className="puppy-available-feature__copy">
             <p className="eyebrow">Available now</p>
-            <h2>{erosTitan.name}</h2>
+            <h2>{erosTitan.name} (Tito)</h2>
             <p className="lead">{erosTitan.note}</p>
             <p>
               Eros Titan is a golden brindle male from Litter E, born
-              26.02.2026, now 4 months old. He is gentle, smart, playful, eats
-              well, loves ball play, and is friendly with other dogs. When a dog
-              is behind a fence on the street, he already shows a young guardian
-              instinct: he raises his coat and gives a bark. His white blaze is
-              now softer, visible mainly as a few lighter hairs.
+              26.02.2026. He is gentle, smart, playful, eats well, loves ball
+              play, and is friendly with other dogs. When a dog is behind a
+              fence on the street, he already shows a young guardian instinct:
+              he raises his coat and gives a bark. His white blaze is now
+              softer, visible mainly as a few lighter hairs.
             </p>
             <Link className="button button--primary" to="/contact">
               Ask about Eros Titan
