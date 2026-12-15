@@ -4,8 +4,13 @@ import puppyImage from "../assets/aria_puppy.webp";
 import ariaAdamExhibitionImage from "../assets/aria_adam_exsibition.webp";
 import adamPoseImage from "../assets/adam_dblack_pose_fhotosuting.jpg";
 import ariaVideo from "../assets/aria_video_14.09.2024.mp4";
+import ariaVideoPreview from "../assets/aria-video-preview.webp";
 import egonFourMonthsVideo from "../assets/egon_4_months.mp4";
 import titanNovaPlayVideo from "../assets/titan&nova_play.mp4";
+import egonFourMonthsPreview from "../assets/egon-four-months-preview.webp";
+import titanNovaPlayPreview from "../assets/titan-nova-play-preview.webp";
+import novaNineMonthsVideo from "../assets/nova-9-months.mp4";
+import novaNineMonthsPreview from "../assets/nova-nine-months-preview.webp";
 import daenerysExhibitionImage from "../assets/Daenerys_Khaleesi_Casa_di_Andrey_exsibition.webp";
 import galleryImage2034 from "../assets/1000082034.jpg";
 import galleryImage491 from "../assets/491736440_3417355075068771_8053323267358177835_n.jpg";
@@ -23,17 +28,22 @@ const galleryVideos = [
   {
     src: egonFourMonthsVideo,
     title: "Egon Imperius Casa di Andrey",
-    poster: puppyImage,
+    poster: egonFourMonthsPreview,
   },
   {
     src: ariaVideo,
     title: "Aria Casa di Andrey",
-    poster: ariaAdamExhibitionImage,
+    poster: ariaVideoPreview,
   },
   {
     src: titanNovaPlayVideo,
     title: "Titan and Nova playing",
-    poster: puppyImage,
+    poster: titanNovaPlayPreview,
+  },
+  {
+    src: novaNineMonthsVideo,
+    title: "Elysia Nova Casa di Andrey – 9 months",
+    poster: novaNineMonthsPreview,
   },
 ];
 
@@ -156,6 +166,7 @@ export default function Gallery() {
                 playsInline
                 preload="none"
                 poster={video.poster}
+                style={{ aspectRatio: "1 / 1" }}
               />
               <figcaption>{video.title}</figcaption>
             </figure>

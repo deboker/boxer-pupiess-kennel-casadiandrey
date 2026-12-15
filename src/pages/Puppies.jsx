@@ -17,6 +17,15 @@ import titoLeashWalkTrainingVideo from "../assets/tito_leache_walk_traning.mp4";
 import titoTeethVideo from "../assets/tito_teath.mp4";
 import titoTeethNineMonthsVideo from "../assets/tito-teath-9-months.mp4";
 import titoWalkingNineMonthsVideo from "../assets/TITO-walkig-s.mp4";
+import titoWalkingPreview from "../assets/tito-walking-preview.webp";
+import titoTeethNineMonthsPreview from "../assets/tito-teeth-nine-months-preview.webp";
+import titoOctoberPhotoPreview from "../assets/tito-october-photo-preview.webp";
+import titoOctoberPreview from "../assets/tito-october-preview.webp";
+import titoSittingPreview from "../assets/tito-sitting-preview.webp";
+import titoLeashPreview from "../assets/tito-leash-preview.webp";
+import titoTeethPreview from "../assets/tito-teeth-preview.webp";
+import titoChairPreview from "../assets/tito-chair-preview.webp";
+import titoStandingWindPreview from "../assets/tito-standing-wind-preview.webp";
 import titanChairRelaxImage from "../assets/titan_chair_relax.jpeg";
 import erosTitanFeaturedPoster from "../assets/SCR-20261012-jlox.webp";
 import { kennelInfo } from "../data/kennel";
@@ -42,48 +51,56 @@ export default function Puppies() {
       type: "video",
       src: titoWalkingNineMonthsVideo,
       alt: "Eros Titan Casa di Andrey walking at nine months",
+      poster: titoWalkingPreview,
       date: "9.12.2026",
     },
     {
       type: "video",
       src: titoTeethNineMonthsVideo,
       alt: "Eros Titan Casa di Andrey teeth at nine months",
+      poster: titoTeethNineMonthsPreview,
       date: "9.12.2026",
     },
     {
       type: "video",
       src: erosTitanOctoberPhotoMovie,
       alt: "Eros Titan Casa di Andrey update",
+      poster: titoOctoberPhotoPreview,
       date: "10.10.2026",
     },
     {
       type: "video",
       src: erosTitanOctoberVideo,
       alt: "Eros Titan Casa di Andrey update",
+      poster: titoOctoberPreview,
       date: "10.10.2026",
     },
     {
       type: "video",
       src: titoSittingPoseVideo,
       alt: "Eros Titan Casa di Andrey sitting pose",
+      poster: titoSittingPreview,
       date: "26.08.2026",
     },
     {
       type: "video",
       src: titoLeashWalkTrainingVideo,
       alt: "Eros Titan Casa di Andrey leash walking training",
+      poster: titoLeashPreview,
       date: "26.08.2026",
     },
     {
       type: "video",
       src: titoTeethVideo,
       alt: "Eros Titan Casa di Andrey teeth",
+      poster: titoTeethPreview,
       date: "26.08.2026",
     },
     {
       type: "video",
       src: titanChairSitVideo,
       alt: "Eros Titan Casa di Andrey sitting on a chair",
+      poster: titoChairPreview,
       date: "10.07.2026",
     },
     {
@@ -104,6 +121,7 @@ export default function Puppies() {
       type: "video",
       src: titanStandingWindVideo,
       alt: "Eros Titan Casa di Andrey standing in the wind",
+      poster: titoStandingWindPreview,
       date: "19.06.2026",
     },
   ];
@@ -186,6 +204,7 @@ export default function Puppies() {
                 className="puppy-available-gallery__button"
                 type="button"
                 key={image.src}
+                style={{ aspectRatio: "1 / 1" }}
                 onClick={() => setSelectedImage(image)}
                 aria-label={`Open larger view: ${image.alt}`}
               >
