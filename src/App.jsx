@@ -21,6 +21,7 @@ const About = lazy(() => import("./pages/About"));
 const BoxerArt = lazy(() => import("./pages/BoxerArt"));
 const ArtworkDetail = lazy(() => import("./pages/ArtworkDetail"));
 const Contact = lazy(() => import("./pages/Contact"));
+const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 function LegacyHashHandler() {
@@ -75,6 +76,7 @@ function AppRoutes() {
             <Route path="boxer-art" element={<BoxerArt />} />
             <Route path="boxer-art/:slug" element={<ArtworkDetail />} />
             <Route path="contact" element={<Contact />} />
+            <Route path="privacy-policy" element={<PrivacyPolicy />} />
             <Route path="home" element={<Navigate to="/" replace />} />
             <Route path="*" element={<NotFound />} />
           </Route>

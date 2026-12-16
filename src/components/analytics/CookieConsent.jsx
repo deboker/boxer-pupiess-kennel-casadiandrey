@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./CookieConsent.css";
+import { Link } from "react-router-dom";
 
 const GA_ID = "G-3EQPRH578S";
 
@@ -42,6 +43,10 @@ export default function CookieConsent({ consent, setConsent }) {
             use our website and improve their experience. You can accept or
             decline analytics cookies.
           </p>
+
+          <Link to="/privacy-policy" className="cda-cookie-policy-link">
+            Privacy & Cookie Policy
+          </Link>
 
           <div className="cda-cookie-actions">
             <button type="button" onClick={() => saveConsent("rejected")}>
