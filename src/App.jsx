@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import {
   BrowserRouter,
   Navigate,
@@ -8,6 +8,9 @@ import {
   useNavigate,
 } from "react-router-dom";
 import Layout from "./components/layout/Layout";
+
+import Analytics from "./components/analytics/Analytics";
+import CookieConsent from "./components/analytics/CookieConsent";
 
 const Home = lazy(() => import("./pages/Home"));
 const OurBoxers = lazy(() => import("./pages/OurBoxers"));
@@ -82,9 +85,17 @@ function AppRoutes() {
 }
 
 export default function App() {
+  const [consent, setConsent] = useState(() =>
+    localStorage.getItem("cda-cookie-consent"),
+  );
+
   return (
     <BrowserRouter>
+      <Analytics consent={consent} />
+
       <AppRoutes />
+
+      <CookieConsent consent={consent} setConsent={setConsent} />
     </BrowserRouter>
   );
 }
