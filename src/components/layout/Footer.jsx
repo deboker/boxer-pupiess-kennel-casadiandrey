@@ -20,6 +20,7 @@ export default function Footer() {
           <Link to="/puppies">Puppies</Link>
           <Link to="/litters">Litters</Link>
           <Link to="/contact">Contact</Link>
+          <Link to="/privacy-policy">Privacy & Cookie Policy</Link>
           {socialLinks.map((link) => (
             <a
               href={link.href}

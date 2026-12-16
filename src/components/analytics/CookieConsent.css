@@ -1,0 +1,196 @@
+/* ========================================
+   CASA DI ANDREY — COOKIE CONSENT
+   ======================================== */
+
+.cda-cookie-banner {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  z-index: 9999;
+
+  width: min(420px, calc(100vw - 3rem));
+  max-height: calc(100dvh - 3rem);
+  overflow-y: auto;
+  padding: clamp(1.25rem, 3vw, 2rem);
+
+  display: grid;
+  gap: 1rem;
+
+  background: #fbf8f3;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+
+  font-family: var(--font-body);
+
+  animation: reveal-up 350ms ease both;
+}
+
+/* Decorative bronze line */
+
+.cda-cookie-banner::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 2px;
+  background: var(--color-accent);
+}
+
+/* Kennel branding */
+
+.cda-cookie-brand {
+  color: var(--color-accent-dark);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Heading */
+
+.cda-cookie-banner h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+/* Description */
+
+.cda-cookie-banner p {
+  margin: 0;
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* Actions */
+
+.cda-cookie-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.cda-cookie-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 46px;
+  padding: 0.75rem 1rem;
+
+  background: transparent;
+  color: var(--color-accent-dark);
+  border: 1px solid var(--color-accent-dark);
+  border-radius: var(--radius-sm);
+
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background var(--transition),
+    color var(--transition),
+    border-color var(--transition);
+}
+
+.cda-cookie-actions button:hover {
+  background: var(--color-accent-dark);
+  border-color: var(--color-accent-dark);
+  color: var(--color-surface);
+}
+
+/* Keyboard accessibility */
+
+.cda-cookie-actions button:focus-visible,
+.cda-cookie-settings:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+/* Floating cookie settings button */
+
+.cda-cookie-settings {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 9998;
+
+  min-height: 36px;
+  padding: 0.5rem 0.85rem;
+
+  background: var(--color-background);
+  color: var(--color-accent-dark);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    background var(--transition),
+    color var(--transition),
+    border-color var(--transition);
+}
+
+.cda-cookie-settings:hover {
+  background: var(--color-accent-dark);
+  border-color: var(--color-accent-dark);
+  color: var(--color-surface);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .cda-cookie-banner {
+    left: 0.75rem;
+    bottom: 0.75rem;
+    width: calc(100vw - 1.5rem);
+    max-height: calc(100dvh - 1.5rem);
+    padding: 1.25rem;
+  }
+
+  .cda-cookie-settings {
+    bottom: 0.75rem;
+    left: 0.75rem;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .cda-cookie-banner {
+    animation: none;
+  }
+
+  .cda-cookie-actions button,
+  .cda-cookie-settings {
+    transition: none;
+  }
+}
+
+.cda-cookie-policy-link {
+  color: var(--color-accent-dark);
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition);
+}
+
+.cda-cookie-policy-link:hover {
+  color: var(--color-accent);
+}

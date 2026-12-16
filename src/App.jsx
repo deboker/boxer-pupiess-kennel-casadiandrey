@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import {
   BrowserRouter,
   Navigate,
@@ -9,6 +9,9 @@ import {
 } from "react-router-dom";
 import Layout from "./components/layout/Layout";
 
+import Analytics from "./components/analytics/Analytics";
+import CookieConsent from "./components/analytics/CookieConsent";
+
 const Home = lazy(() => import("./pages/Home"));
 const OurBoxers = lazy(() => import("./pages/OurBoxers"));
 const Litters = lazy(() => import("./pages/Litters"));
@@ -18,6 +21,7 @@ const About = lazy(() => import("./pages/About"));
 const BoxerArt = lazy(() => import("./pages/BoxerArt"));
 const ArtworkDetail = lazy(() => import("./pages/ArtworkDetail"));
 const Contact = lazy(() => import("./pages/Contact"));
+const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 function LegacyHashHandler() {
@@ -72,6 +76,7 @@ function AppRoutes() {
             <Route path="boxer-art" element={<BoxerArt />} />
             <Route path="boxer-art/:slug" element={<ArtworkDetail />} />
             <Route path="contact" element={<Contact />} />
+            <Route path="privacy-policy" element={<PrivacyPolicy />} />
             <Route path="home" element={<Navigate to="/" replace />} />
             <Route path="*" element={<NotFound />} />
           </Route>
@@ -82,9 +87,17 @@ function AppRoutes() {
 }
 
 export default function App() {
+  const [consent, setConsent] = useState(() =>
+    localStorage.getItem("cda-cookie-consent"),
+  );
+
   return (
     <BrowserRouter>
+      <Analytics consent={consent} />
+
       <AppRoutes />
+
+      <CookieConsent consent={consent} setConsent={setConsent} />
     </BrowserRouter>
   );
 }
