@@ -8,6 +8,7 @@ import {
   useNavigate,
 } from "react-router-dom";
 import Layout from "./components/layout/Layout";
+import ScrollToTop from "./components/ScrollToTop";
 
 import Analytics from "./components/analytics/Analytics";
 import CookieConsent from "./components/analytics/CookieConsent";
@@ -45,16 +46,6 @@ function LegacyHashHandler() {
       navigate("/contact", { replace: true });
       return;
     }
-
-    if (location.hash === "#top") {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-      return;
-    }
-
-    const target = document.querySelector(location.hash);
-    if (target) {
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
   }, [location, navigate]);
 
   return null;
@@ -65,6 +56,7 @@ function AppRoutes() {
     <>
       <LegacyHashHandler />
       <Suspense fallback={<div className="route-loading">Loading...</div>}>
+        <ScrollToTop />
         <Routes>
           <Route element={<Layout />}>
             <Route index element={<Home />} />

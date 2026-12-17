@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { FaImage, FaVideo } from "react-icons/fa";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import Meta from "../components/Meta";
 import PuppyCard from "../components/home/PuppyCard";
 import puppyMeetingImage from "../assets/aria-vlajko-meet-new.webp";
@@ -37,7 +37,6 @@ const titanFirst = (puppies) => [
 ];
 
 export default function Puppies() {
-  const location = useLocation();
   const [selectedImage, setSelectedImage] = useState(null);
   const erosTitan = currentPuppies.find(
     (puppy) => puppy.name === "Eros Titan Casa di Andrey"
@@ -125,20 +124,6 @@ export default function Puppies() {
       date: "19.06.2026",
     },
   ];
-
-  useEffect(() => {
-    if (
-      location.hash === "#available-8weeks" ||
-      location.hash === "#eros-titan"
-    ) {
-      const targetId =
-        location.hash === "#eros-titan" ? "eros-titan" : "available-8weeks";
-
-      document
-        .getElementById(targetId)
-        ?.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  }, [location.hash]);
 
   useEffect(() => {
     if (!selectedImage) return undefined;
