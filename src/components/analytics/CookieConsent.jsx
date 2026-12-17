@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./CookieConsent.css";
 import { Link } from "react-router-dom";
+import { FaCookieBite } from "react-icons/fa";
 
 const GA_ID = "G-3EQPRH578S";
 
@@ -64,9 +65,11 @@ export default function CookieConsent({ consent, setConsent }) {
         <button
           type="button"
           className="cda-cookie-settings"
+          aria-label="Cookie settings"
+          title="Cookie settings"
           onClick={() => setSettingsOpen(true)}
         >
-          Cookie settings
+          <FaCookieBite aria-hidden="true" focusable="false" />
         </button>
       )}
     </>
