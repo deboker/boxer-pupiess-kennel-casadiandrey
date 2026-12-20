@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, memo, startTransition, Suspense, useEffect, useState } from "react";
 import {
   BrowserRouter,
   Navigate,
@@ -7,11 +7,14 @@ import {
   useLocation,
   useNavigate,
 } from "react-router-dom";
+import CalendarProvider from "./components/CalendarProvider.jsx";
+import { publicRoutes } from "./seo/routes.js";
 import Layout from "./components/layout/Layout";
 import ScrollToTop from "./components/ScrollToTop";
 
 import Analytics from "./components/analytics/Analytics";
 import CookieConsent from "./components/analytics/CookieConsent";
+import { readConsent } from "./components/analytics/consent";
 
 const Home = lazy(() => import("./pages/Home"));
 const OurBoxers = lazy(() => import("./pages/OurBoxers"));
@@ -24,6 +27,8 @@ const ArtworkDetail = lazy(() => import("./pages/ArtworkDetail"));
 const Contact = lazy(() => import("./pages/Contact"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+
+const pages = { Home, OurBoxers, Litters, Puppies, Gallery, About, BoxerArt, Contact, PrivacyPolicy };
 
 function LegacyHashHandler() {
   const location = useLocation();
@@ -51,7 +56,8 @@ function LegacyHashHandler() {
   return null;
 }
 
-function AppRoutes() {
+// Consent changes must not reschedule a still-dehydrated lazy route boundary.
+const AppRoutes = memo(function AppRoutes() {
   return (
     <>
       <LegacyHashHandler />
@@ -59,37 +65,37 @@ function AppRoutes() {
         <ScrollToTop />
         <Routes>
           <Route element={<Layout />}>
-            <Route index element={<Home />} />
-            <Route path="our-boxers" element={<OurBoxers />} />
-            <Route path="litters" element={<Litters />} />
-            <Route path="puppies" element={<Puppies />} />
-            <Route path="gallery" element={<Gallery />} />
-            <Route path="about" element={<About />} />
-            <Route path="boxer-art" element={<BoxerArt />} />
-            <Route path="boxer-art/:slug" element={<ArtworkDetail />} />
-            <Route path="contact" element={<Contact />} />
-            <Route path="privacy-policy" element={<PrivacyPolicy />} />
-            <Route path="home" element={<Navigate to="/" replace />} />
+            {publicRoutes.filter((route) => route.page !== "ArtworkDetail").map((route) => {
+              const Page = pages[route.page];
+              return <Route caseSensitive key={route.path} path={route.path} element={<Page />} />;
+            })}
+            <Route caseSensitive path="boxer-art/:slug" element={<ArtworkDetail />} />
+            <Route caseSensitive path="home" element={<Navigate to="/" replace />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>
       </Suspense>
     </>
   );
-}
+});
 
-export default function App() {
-  const [consent, setConsent] = useState(() =>
-    localStorage.getItem("cda-cookie-consent"),
-  );
+export default function App({ Router = BrowserRouter, location, initialDay }) {
+  // Match the storage-independent build render, then restore the browser's
+  // guarded choice in a transition so pending lazy boundaries can hydrate first.
+  const [consent, setConsent] = useState(null);
+  useEffect(() => {
+    startTransition(() => setConsent(readConsent()));
+  }, []);
 
   return (
-    <BrowserRouter>
+    <CalendarProvider initialDay={initialDay}>
+    <Router location={location}>
       <Analytics consent={consent} />
 
       <AppRoutes />
 
-      <CookieConsent consent={consent} setConsent={setConsent} />
-    </BrowserRouter>
+      <CookieConsent consent={consent} setConsent={(value) => startTransition(() => setConsent(value))} />
+    </Router>
+    </CalendarProvider>
   );
 }

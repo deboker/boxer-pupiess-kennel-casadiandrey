@@ -10,6 +10,8 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+test-results
+playwright-report
 *.local
 
 # Editor directories and files
@@ -28,3 +30,19 @@ dist-ssr
 
 # Temporary Vite config cache files
 vite.config.js.timestamp-*.mjs
+
+# Local-only rejected font experiment; retain measurements, not its mutating helper.
+/docs/performance-phase-4b-2026-12-19/fetch-fonts.js
+/docs/performance-phase-4b-2026-12-19/original-google-fonts.css
+
+# Private raw measurements/failed experiments; concise summaries stay versioned.
+/docs/performance-audit-2026-12-18/live-home.json
+/docs/performance-audit-2026-12-18/live-puppies.json
+/docs/performance-audit-2026-12-18/partial-local-home.json
+/docs/performance-audit-2026-12-18/partial-local-puppies.json
+/docs/performance-audit-2026-12-18/intermediate-client-assets.json
+/docs/performance-phase-4b-2026-12-19/*-home-*.json
+/docs/performance-phase-4b-2026-12-19/attempt-*.json
+/docs/performance-phase-4b-2026-12-19/font-provenance.json
+/SKILLS-AUDIT.md
+/SKILLS-RUNTIME-AUDIT.md

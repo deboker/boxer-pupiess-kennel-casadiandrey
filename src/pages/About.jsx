@@ -6,11 +6,7 @@ import familyMomentsImage from "../assets/casa_di_andrey_Family_moments.webp";
 export default function About() {
   return (
     <>
-      <Meta
-        title="About"
-        description="Casa di Andrey kennel story, experience, Boxer breed connection, and philosophy."
-        path="/about"
-      />
+      <Meta />
       <section className="page-hero">
         <p className="eyebrow">About the kennel</p>
         <h1>Almost three decades with European Boxers.</h1>

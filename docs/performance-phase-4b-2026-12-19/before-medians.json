@@ -1,0 +1,10 @@
+{
+  "score": 88,
+  "first-contentful-paint": 2123.05075,
+  "largest-contentful-paint": 3549.7158000000004,
+  "speed-index": 2123.05075,
+  "total-blocking-time": 0,
+  "cumulative-layout-shift": 0,
+  "server-response-time": 1.3719999999999999,
+  "total-byte-weight": 1587499
+}

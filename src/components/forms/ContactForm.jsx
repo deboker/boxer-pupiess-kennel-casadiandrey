@@ -1,9 +1,21 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { kennelInfo } from "../../data/kennel";
 
+// Netlify detection lives in index.html, outside hydration; the host rewrites
+// detection markup. Keep only the submission fields in this interactive form.
 const ContactForm = () => {
   const [errors, setErrors] = useState({});
   const [submitStatus, setSubmitStatus] = useState("idle");
+  const summaryRef = useRef(null);
+  const successRef = useRef(null);
+
+  useEffect(() => {
+    if (Object.keys(errors).length) summaryRef.current?.focus();
+  }, [errors]);
+
+  useEffect(() => {
+    if (submitStatus === "success") successRef.current?.focus();
+  }, [submitStatus]);
 
   const encodeFormData = (formData) =>
     new URLSearchParams(formData).toString();
@@ -19,7 +31,9 @@ const ContactForm = () => {
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!email) nextErrors.email = "Email is required.";
-    else if (!emailRegex.test(email)) nextErrors.email = "Please enter a valid email.";
+    else if (!emailRegex.test(email) || form.email.validity.typeMismatch) {
+      nextErrors.email = "Please enter a valid email.";
+    }
 
     if (!phone) nextErrors.phone = "Phone is required.";
     if (!message) nextErrors.message = "Message is required.";
@@ -71,7 +85,7 @@ const ContactForm = () => {
       </div>
 
       {submitStatus === "success" ? (
-        <div className="contact-success" role="status">
+        <div ref={successRef} className="contact-success" role="status" tabIndex={-1}>
           <p className="eyebrow">Message sent</p>
           <h2>Thank you for contacting Casa di Andrey.</h2>
           <p>
@@ -84,12 +98,28 @@ const ContactForm = () => {
           name="contact"
           method="POST"
           action="/"
-          data-netlify="true"
-          data-netlify-honeypot="bot-field"
           id="contact-form"
           className="contact-form"
           onSubmit={handleSubmit}
+          noValidate
+          aria-busy={submitStatus === "submitting"}
         >
+          {Object.keys(errors).length > 0 && (
+            <div ref={summaryRef} className="form-error-summary" tabIndex={-1}
+              role="region" aria-labelledby="contact-errors-title">
+              <h3 id="contact-errors-title">Please correct the following fields</h3>
+              <ul>
+                {Object.entries(errors).map(([field, message]) => (
+                  <li key={field}>
+                    <a href={`#${field}`} onClick={(event) => {
+                      event.preventDefault();
+                      document.getElementById(field)?.focus();
+                    }}>{message}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
           <input type="hidden" name="form-name" value="contact" />
           <p className="hidden">
             <label>
@@ -100,8 +130,10 @@ const ContactForm = () => {
 
           <div className="form-field">
             <label htmlFor="name">Full Name</label>
-            <input name="name" placeholder="Full Name" type="text" id="name" required />
-            {errors.name && <p className="error-text">{errors.name}</p>}
+            <input name="name" placeholder="Full Name" type="text" id="name" required
+              autoComplete="name" aria-invalid={Boolean(errors.name)}
+              aria-describedby={errors.name ? "name-error" : undefined} />
+            {errors.name && <p className="error-text" id="name-error">{errors.name}</p>}
           </div>
 
           <div className="form-grid">
@@ -113,8 +145,11 @@ const ContactForm = () => {
                 type="email"
                 id="email"
                 required
+                autoComplete="email"
+                aria-invalid={Boolean(errors.email)}
+                aria-describedby={errors.email ? "email-error" : undefined}
               />
-              {errors.email && <p className="error-text">{errors.email}</p>}
+              {errors.email && <p className="error-text" id="email-error">{errors.email}</p>}
             </div>
 
             <div className="form-field">
@@ -125,8 +160,11 @@ const ContactForm = () => {
                 type="tel"
                 id="phone"
                 required
+                autoComplete="tel"
+                aria-invalid={Boolean(errors.phone)}
+                aria-describedby={errors.phone ? "phone-error" : undefined}
               />
-              {errors.phone && <p className="error-text">{errors.phone}</p>}
+              {errors.phone && <p className="error-text" id="phone-error">{errors.phone}</p>}
             </div>
           </div>
 
@@ -138,8 +176,10 @@ const ContactForm = () => {
               rows="8"
               id="message"
               required
+              aria-invalid={Boolean(errors.message)}
+              aria-describedby={errors.message ? "message-error" : undefined}
             ></textarea>
-            {errors.message && <p className="error-text">{errors.message}</p>}
+            {errors.message && <p className="error-text" id="message-error">{errors.message}</p>}
           </div>
 
           {submitStatus === "error" && (

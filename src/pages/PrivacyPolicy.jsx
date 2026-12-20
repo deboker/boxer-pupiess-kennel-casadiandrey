@@ -4,11 +4,7 @@ import Meta from "../components/Meta";
 export default function PrivacyPolicy() {
   return (
     <>
-      <Meta
-        title="Privacy & Cookie Policy"
-        description="Learn how Casa di Andrey handles personal information, cookies, Google Analytics and your privacy preferences."
-        path="/privacy-policy"
-      />
+      <Meta />
       <section className="page-hero">
         <p className="eyebrow">Casa di Andrey</p>
         <h1>Privacy & Cookie Policy</h1>

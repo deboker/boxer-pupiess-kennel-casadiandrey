@@ -1,0 +1,198 @@
+{
+  "checkedAt": "2026-12-19T08:45:34.096Z",
+  "pages": 24,
+  "artworks": 15,
+  "changedExistingFiles": [
+    "README.md",
+    "docs/performance-audit-2026-12-18.md",
+    "scripts/build.js",
+    "scripts/seo-plugin.js",
+    "src/data/artworks.js",
+    "tests/prerender/prerender.test.js",
+    "tests/seo/seo.spec.js",
+    "tests/seo/seo.test.js",
+    "vite.config.js"
+  ],
+  "ownerRecordsPreserved": true,
+  "allSourceMediaAndFourSkillsPreserved": true,
+  "allArtworkOutputsByteIdentical": true,
+  "cleanOutputVerified": true,
+  "tests": {
+    "unit": 15,
+    "seoArtifact": 5,
+    "seoBrowser": 30,
+    "accessibility": 43,
+    "prerenderArtifact": 3,
+    "hydration": 34,
+    "total": 130,
+    "failed": 0,
+    "skipped": 0
+  },
+  "inventory": [
+    {
+      "path": "/",
+      "html": "index.html",
+      "prerendered": true
+    },
+    {
+      "path": "/our-boxers",
+      "html": "our-boxers.html",
+      "prerendered": true
+    },
+    {
+      "path": "/litters",
+      "html": "litters.html",
+      "prerendered": true
+    },
+    {
+      "path": "/puppies",
+      "html": "puppies.html",
+      "prerendered": true
+    },
+    {
+      "path": "/gallery",
+      "html": "gallery.html",
+      "prerendered": true
+    },
+    {
+      "path": "/about",
+      "html": "about.html",
+      "prerendered": true
+    },
+    {
+      "path": "/boxer-art",
+      "html": "boxer-art.html",
+      "prerendered": true
+    },
+    {
+      "path": "/contact",
+      "html": "contact.html",
+      "prerendered": true
+    },
+    {
+      "path": "/privacy-policy",
+      "html": "privacy-policy.html",
+      "prerendered": true
+    },
+    {
+      "path": "/boxer-art/elysia-novas-delicate-gold-necklace",
+      "html": "boxer-art/elysia-novas-delicate-gold-necklace.html",
+      "prerendered": true,
+      "artwork": "Elysia Nova’s Delicate Gold Necklace",
+      "image": "https://casa-di-andrey.com/assets/Elysia%20Nova%E2%80%99s%20Delicate%20Gold%20Necklace-D5NvlTG8.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/eros-titan-in-a-classical-courtyard",
+      "html": "boxer-art/eros-titan-in-a-classical-courtyard.html",
+      "prerendered": true,
+      "artwork": "Eros Titan in a Classical Courtyard",
+      "image": "https://casa-di-andrey.com/assets/Eros_Titan_in_a_Classical_Courtyard-CTpTyWxv.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/regal-canine-classical-terrace",
+      "html": "boxer-art/regal-canine-classical-terrace.html",
+      "prerendered": true,
+      "artwork": "Regal Canine on a Classical Terrace",
+      "image": "https://casa-di-andrey.com/assets/Eros_titan_Regal_canine_on_a_classical_terrace-Ca4yNn7H.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/the-noble-presence",
+      "html": "boxer-art/the-noble-presence.html",
+      "prerendered": true,
+      "artwork": "The Noble Presence",
+      "image": "https://casa-di-andrey.com/assets/nova_cda_portret-iyOKPsTr.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/three-boxer-puppies-in-golden-warmth",
+      "html": "boxer-art/three-boxer-puppies-in-golden-warmth.html",
+      "prerendered": true,
+      "artwork": "Three Boxer Puppies in Golden Warmth",
+      "image": "https://casa-di-andrey.com/assets/eros-magnus-eros-titan-elysia-nova_Three_boxer_puppies_in_golden_warmth-PrxAtrLa.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/regal-interior",
+      "html": "boxer-art/regal-interior.html",
+      "prerendered": true,
+      "artwork": "Regal Interior",
+      "image": "https://casa-di-andrey.com/assets/aria_digital_art_Regal_brindle_dog_grand_interior-Bj4xMf5R.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/classical-garden-reverie",
+      "html": "boxer-art/classical-garden-reverie.html",
+      "prerendered": true,
+      "artwork": "Classical Garden Reverie",
+      "image": "https://casa-di-andrey.com/assets/Aria_Regal_boxer_in_classical_garden_setting-DttQC7XE.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/sunlit-terrace",
+      "html": "boxer-art/sunlit-terrace.html",
+      "prerendered": true,
+      "artwork": "Sunlit Terrace",
+      "image": "https://casa-di-andrey.com/assets/Daenerys_Khaleesi_Relaxing_on_a_sunlit_terrace-KbH2j_u9.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/golden-garden-stride",
+      "html": "boxer-art/golden-garden-stride.html",
+      "prerendered": true,
+      "artwork": "Golden Garden Stride",
+      "image": "https://casa-di-andrey.com/assets/Adam_D_Black_in_the_Garden-wApYOxuB.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/noble-guardian",
+      "html": "boxer-art/noble-guardian.html",
+      "prerendered": true,
+      "artwork": "Noble Guardian",
+      "image": "https://casa-di-andrey.com/assets/adam_dblack_Noble_guardian-Co1Iriz7.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/classical-puppy-portrait",
+      "html": "boxer-art/classical-puppy-portrait.html",
+      "prerendered": true,
+      "artwork": "Classical Puppy Portrait",
+      "image": "https://casa-di-andrey.com/assets/adam_dblack_puppy_classical_setting-G9y143oZ.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/blue-eyed-puppy-portrait",
+      "html": "boxer-art/blue-eyed-puppy-portrait.html",
+      "prerendered": true,
+      "artwork": "Blue-Eyed Puppy Portrait",
+      "image": "https://casa-di-andrey.com/assets/adam_dblack_Sweet_puppy_portrait-CmRChfrx.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/classical-regal-portrait",
+      "html": "boxer-art/classical-regal-portrait.html",
+      "prerendered": true,
+      "artwork": "Classical Regal Portrait",
+      "image": "https://casa-di-andrey.com/assets/Aprillia_Von_der_Drachenwiese_Regal_boxer_in_classical_portrait_style-R12X-lZG.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/classical-garden-portrait",
+      "html": "boxer-art/classical-garden-portrait.html",
+      "prerendered": true,
+      "artwork": "Classical Garden Portrait",
+      "image": "https://casa-di-andrey.com/assets/Aprillia_Von_der_DrachenwieseBoxer_dog_classical_garden-BIFhw1Qp.webp",
+      "imageBytesPreserved": true
+    },
+    {
+      "path": "/boxer-art/noble-boxer-dramatic-portrait",
+      "html": "boxer-art/noble-boxer-dramatic-portrait.html",
+      "prerendered": true,
+      "artwork": "Noble Boxer in Dramatic Portrait",
+      "image": "https://casa-di-andrey.com/assets/Cartier_VAF_E_PLURIBUS_UNUMNoble_boxer_in_dramatic_portrait-BI9ChpKG.webp",
+      "imageBytesPreserved": true
+    }
+  ]
+}

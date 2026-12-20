@@ -1,5 +1,6 @@
-import { Link, Navigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import Meta from "../components/Meta";
+import NotFound from "./NotFound";
 import { artworkLicenseNotes, artworks } from "../data/artworks";
 
 const protectedImageProps = {
@@ -12,16 +13,12 @@ export default function ArtworkDetail() {
   const artwork = artworks.find((item) => item.slug === slug);
 
   if (!artwork) {
-    return <Navigate to="/boxer-art" replace />;
+    return <NotFound />;
   }
 
   return (
     <div className="boxer-art-page">
-      <Meta
-        title={`${artwork.title} | Boxer Art`}
-        description={artwork.shortDescription}
-        path={`/boxer-art/${artwork.slug}`}
-      />
+      <Meta />
 
       <section className="boxer-art-detail-hero">
         <div className="boxer-art-detail-hero__copy">

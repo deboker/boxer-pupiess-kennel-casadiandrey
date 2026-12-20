@@ -39,11 +39,7 @@ export default function Home() {
 
   return (
     <>
-      <Meta
-        title="Casa di Andrey | German Boxer Kennel"
-        description="Casa di Andrey is a German Boxer kennel presenting Litter E, available puppy information, Boxer photographs, and contact details."
-        path="/"
-      />
+      <Meta />
 
       <section className="hero" id="meeting">
         <img src={heroImage} alt="Casa di Andrey German Boxer dogs" />

@@ -4,11 +4,7 @@ import Meta from "../components/Meta";
 export default function NotFound() {
   return (
     <>
-      <Meta
-        title="Page not found"
-        description="The requested Casa di Andrey page could not be found."
-        path="/404"
-      />
+      <Meta />
       <section className="page-hero">
         <p className="eyebrow">404</p>
         <h1>Page not found.</h1>

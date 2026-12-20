@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Meta from "../components/Meta";
+import Lightbox from "../components/Lightbox";
 import puppyImage from "../assets/aria_puppy.webp";
 import ariaAdamExhibitionImage from "../assets/aria_adam_exsibition.webp";
 import adamPoseImage from "../assets/adam_dblack_pose_fhotosuting.jpg";
@@ -64,26 +65,9 @@ export default function Gallery() {
       currentIndex === null ? null : (currentIndex + 1) % galleryImages.length
     );
 
-  useEffect(() => {
-    if (selectedImageIndex === null) return undefined;
-
-    const handleKeyDown = (event) => {
-      if (event.key === "Escape") closeLightbox();
-      if (event.key === "ArrowLeft") showPreviousImage();
-      if (event.key === "ArrowRight") showNextImage();
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [selectedImageIndex]);
-
   return (
     <>
-      <Meta
-        title="Gallery"
-        description="A curated gallery of Casa di Andrey Boxer photographs and selected puppy videos."
-        path="/gallery"
-      />
+      <Meta />
       <section className="page-hero">
         <p className="eyebrow">Gallery</p>
         <h1>Moments from Casa di Andrey.</h1>
@@ -106,49 +90,18 @@ export default function Gallery() {
       </section>
 
       {selectedImage && (
-        <div
-          className="image-lightbox"
-          role="dialog"
-          aria-modal="true"
-          aria-label={selectedImage.alt}
-          onClick={closeLightbox}
+        <Lightbox
+          label={selectedImage.alt}
+          onClose={closeLightbox}
+          onPrevious={showPreviousImage}
+          onNext={showNextImage}
         >
-          <button
-            className="image-lightbox__close"
-            type="button"
-            onClick={closeLightbox}
-            aria-label="Close image"
-          >
-            Close
-          </button>
-          <button
-            className="image-lightbox__nav image-lightbox__nav--previous"
-            type="button"
-            onClick={(event) => {
-              event.stopPropagation();
-              showPreviousImage();
-            }}
-            aria-label="Previous image"
-          >
-            ‹
-          </button>
           <img
             src={selectedImage.src}
             alt={selectedImage.alt}
             onClick={(event) => event.stopPropagation()}
           />
-          <button
-            className="image-lightbox__nav image-lightbox__nav--next"
-            type="button"
-            onClick={(event) => {
-              event.stopPropagation();
-              showNextImage();
-            }}
-            aria-label="Next image"
-          >
-            ›
-          </button>
-        </div>
+        </Lightbox>
       )}
 
       <section className="section gallery-video-section">

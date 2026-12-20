@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
-
-const GA_ID = "G-3EQPRH578S";
+import { GA_ID, setAnalyticsConsent } from "./consent";
 
 let initialized = false;
 let lastPage = null;
@@ -10,9 +9,9 @@ export default function Analytics({ consent }) {
   const { pathname, search } = useLocation();
 
   useEffect(() => {
-    if (!import.meta.env.PROD) return;
+    setAnalyticsConsent(consent);
 
-    window[`ga-disable-${GA_ID}`] = consent !== "accepted";
+    if (!import.meta.env.PROD) return;
 
     if (consent !== "accepted") {
       lastPage = null;

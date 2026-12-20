@@ -43,11 +43,11 @@ export default function PuppyCard({ puppy, darkMode }) {
         </div>
       )}
       <p className="puppy-name">{puppy.name}</p>
-      <span
-        className="gender-icon"
-        aria-label={puppy.gender === "female" ? "Female" : "Male"}
-      >
-        {puppy.gender === "female" ? <FaVenus /> : <FaMars />}
+      <span className="gender-icon">
+        <span className="visually-hidden">{puppy.gender === "female" ? "Female" : "Male"}</span>
+        {puppy.gender === "female"
+          ? <FaVenus aria-hidden="true" focusable="false" />
+          : <FaMars aria-hidden="true" focusable="false" />}
       </span>
       <p className="puppy-note">{puppy.note}</p>
     </article>

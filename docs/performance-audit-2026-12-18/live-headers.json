@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-12-18T20:27:10.903Z",
+  "note": "Bounded HEAD requests; one 32-byte range GET, no full media downloads",
+  "responses": [
+    {
+      "kind": "home",
+      "url": "https://casa-di-andrey.com/",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "content-length": "750",
+        "content-encoding": "br",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "W/\"ed6c2b9c96cfb83fc5d413789484b2b9-ssl\"",
+        "accept-ranges": "bytes",
+        "age": "0",
+        "server": "Netlify",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "kind": "hero",
+      "url": "https://casa-di-andrey.com/assets/banner_aria_puppy-Bc0MJpse.webp",
+      "status": 200,
+      "headers": {
+        "content-type": "image/webp",
+        "content-length": "623636",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"c1c0c4507388ae2f1aa5ecfd60e104d0-ssl\"",
+        "accept-ranges": "bytes",
+        "age": "2",
+        "server": "Netlify"
+      }
+    },
+    {
+      "kind": "hashed-js",
+      "url": "https://casa-di-andrey.com/assets/index-DRxIbv_U.js",
+      "status": 200,
+      "headers": {
+        "content-type": "application/javascript; charset=UTF-8",
+        "content-encoding": "br",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "W/\"ea39e2b809f19a55a2b6f6e844ec5075-ssl\"",
+        "accept-ranges": "bytes",
+        "age": "0",
+        "server": "Netlify",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "kind": "hashed-css",
+      "url": "https://casa-di-andrey.com/assets/index-CnyUBZDU.css",
+      "status": 200,
+      "headers": {
+        "content-type": "text/css; charset=UTF-8",
+        "content-encoding": "br",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "W/\"1dac7e8830be1fd83eae5017e7e58b07-ssl\"",
+        "accept-ranges": "bytes",
+        "age": "1",
+        "server": "Netlify",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "kind": "video",
+      "url": "https://casa-di-andrey.com/assets/egon_4_months-Bce2xJkd.mp4",
+      "status": 200,
+      "headers": {
+        "content-type": "video/mp4",
+        "content-length": "1305533",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"083c12fb58ed76a272952f40efcb5d01-ssl\"",
+        "accept-ranges": "bytes",
+        "age": "0",
+        "server": "Netlify"
+      }
+    },
+    {
+      "kind": "video-range",
+      "url": "https://casa-di-andrey.com/assets/egon_4_months-Bce2xJkd.mp4",
+      "status": 206,
+      "contentRange": "bytes 0-31/1305533",
+      "bytes": 32
+    }
+  ]
+}
