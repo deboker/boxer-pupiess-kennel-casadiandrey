@@ -1,4 +1,5 @@
 import novaPortrait from "../assets/nova_cda_portret.webp";
+import elysiaNovaGoldNecklace from "../assets/Elysia Nova’s Delicate Gold Necklace.webp";
 import erosTitanCourtyard from "../assets/Eros_Titan_in_a_Classical_Courtyard.webp";
 import ariaDigitalArt from "../assets/aria_digital_art_Regal_brindle_dog_grand_interior.webp";
 import ariaClassicalGarden from "../assets/Aria_Regal_boxer_in_classical_garden_setting.webp";
@@ -57,13 +58,24 @@ const createArtwork = ({
 
 export const artworks = [
   createArtwork({
+    id: "elysia-nova-delicate-gold-necklace",
+    slug: "elysia-novas-delicate-gold-necklace",
+    title: "Elysia Nova’s Delicate Gold Necklace",
+    dogName: "Elysia Nova",
+    image: elysiaNovaGoldNecklace,
+    featured: true,
+    shortDescription:
+      "Elysia Nova stands in a golden courtyard, a delicate gold necklace catching the light against her warm fawn coat.",
+    description:
+      "A portrait of gentle curiosity and understated elegance. Elysia Nova gazes upward from a timeworn stone courtyard, her expressive dark eyes and white chest framed by a warm fawn coat. A fine gold necklace adds a delicate glimmer, while classical arches, olive foliage, and reflections on the stone create a softly luminous Casa di Andrey artwork.",
+  }),
+  createArtwork({
     id: "eros-titan-classical-courtyard",
     slug: "eros-titan-in-a-classical-courtyard",
     title: "Eros Titan in a Classical Courtyard",
     dogName: "Eros Titan",
     image: erosTitanCourtyard,
     aspectRatio: "3:4",
-    featured: true,
     shortDescription:
       "Eros Titan rests beside weathered stone columns, his brindle coat glowing in the courtyard's golden light.",
     description:
