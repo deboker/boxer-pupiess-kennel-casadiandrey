@@ -1,0 +1,605 @@
+{
+  "verifiedAt": "2026-12-20T08:08:39.174Z",
+  "baseRevision": "8a6f9a2fe1f0920e3fc3f7687278558c0a0ecb23",
+  "fetchedOriginMain": "8a6f9a2fe1f0920e3fc3f7687278558c0a0ecb23",
+  "testedMergeRevision": "e46044b5dcbf54483a5a1f3a1392ada6a4a57f3a",
+  "ownerPreservationRevision": "253b88c8910d56f5b80e5b85bf9cb532c7ae8b66",
+  "implementationRevision": "1bb84a5042b410300253d3ebf02ac1b14b992831",
+  "evidenceRevision": "54b4def79910ca3fb73f87a8b4de5a538be5d613",
+  "originalCheckoutBranch": "preservation/owner-artwork-2026-12-20",
+  "backup": {
+    "label": "phase-6b-2026-12-20T07-57-49-618Z",
+    "manifestSha256": "6669e035032b057a793370e882e6687d3085f116a9c77367022119abd18a429b",
+    "bundleSha256": "b808b364de1b6cefccdb5916f486d382a8699971a64913c8ab64b7ce88443f02",
+    "verifiedOriginalFiles": 165,
+    "verifiedReleaseFiles": 296,
+    "allArchivedFileHashesRechecked": true
+  },
+  "preservation": {
+    "ownerArtworkRecords": 15,
+    "ownerRecordsIdentical": true,
+    "normalizedArtworkSha256": "db2e07e880927353307b884c3721bc1b469ad9015111d4af3bc0b8244ce98bd5",
+    "sourceMediaFiles": 101,
+    "allMediaIdentical": true,
+    "originalCheckoutFileContentsUnchanged": true,
+    "skills": [
+      {
+        "path": ".agents/skills/accessibility-audit/SKILL.md",
+        "sha256": "6d8279b6248fe8daf0fc1786d6e6317258f44136de6551a18b9c125249b0e1f8"
+      },
+      {
+        "path": ".agents/skills/performance-audit/SKILL.md",
+        "sha256": "e79da4deebf8dfa67f9731433c030d1fe84292f6edfc664d78aa587f5e492504"
+      },
+      {
+        "path": ".agents/skills/project-audit/SKILL.md",
+        "sha256": "f09ae1da2108761f48cd1277ca7e93a5049ab39ac84a0f00d46d06b851f51e45"
+      },
+      {
+        "path": ".agents/skills/seo-audit/SKILL.md",
+        "sha256": "e217d2c7db3cea13dfb2134bd75d3e400ee479d2154de55d8f604610d533da2e"
+      }
+    ],
+    "testFiles": [
+      {
+        "path": "tests/accessibility/accessibility.spec.js",
+        "sha256": "c74b7a91b9b1caad2b88b129e6aeb9721727205921ac0d37c8031461e13d8b7b"
+      },
+      {
+        "path": "tests/accessibility/consent-persistence.spec.js",
+        "sha256": "0ad2a6d33ee43b71ad90e438e63c9337be090373aa9ec8ec97651ff883e18ade"
+      },
+      {
+        "path": "tests/artwork-assets.test.js",
+        "sha256": "b43e2ad5d98b36c2df814b3739c3b2e15ea00234f873a799cf4f263663c1df6d"
+      },
+      {
+        "path": "tests/asset-paths.test.js",
+        "sha256": "678c5daa1014c9621cd594e7dc1a9d1fcf8b2e8c8b09244ffad57eece89f2523"
+      },
+      {
+        "path": "tests/consent.test.js",
+        "sha256": "72e18d2bc5b5c7a1ffabf44be04284b066433673dc516df1a6fcf9a0b3430d3f"
+      },
+      {
+        "path": "tests/performance/assets.test.js",
+        "sha256": "eded3ec89b3cd6c27f6311f79f1ac4b8b6c38cc018ecbe41b56777d38c8e30d8"
+      },
+      {
+        "path": "tests/performance/delivery.spec.js",
+        "sha256": "038f617c0cefe699d920fb6512459ac8d1c517631e2cbf03b034e4c890d31758"
+      },
+      {
+        "path": "tests/prerender/prerender.spec.js",
+        "sha256": "510e3abeae1f105d2492941496959e1bf628653b74ecf13b31332102c5e43fd1"
+      },
+      {
+        "path": "tests/prerender/prerender.test.js",
+        "sha256": "0c353a8dc99f8854ba9e16405cb5e3b901c494061f8a76bdb6cea99cdb118d9d"
+      },
+      {
+        "path": "tests/seo/seo.spec.js",
+        "sha256": "14fd1b535a722d40259b39196ed11b4b2aee9125d15c4c2234763f50806fa574"
+      },
+      {
+        "path": "tests/seo/seo.test.js",
+        "sha256": "11ae8563e48b38c5b30c1f74124e6fc44f37c100c1e204d68f153e87fd00da72"
+      }
+    ]
+  },
+  "checks": {
+    "lint": "passed",
+    "cleanBuild": "passed",
+    "unit": 22,
+    "seoArtifact": 5,
+    "seoBrowser": 30,
+    "accessibilityAndConsent": 50,
+    "prerenderArtifact": 3,
+    "hydration": 34,
+    "performanceArtifact": 2,
+    "performanceBrowser": 2,
+    "total": 148,
+    "failed": 0,
+    "skipped": 0
+  },
+  "routes": [
+    {
+      "path": "/",
+      "html": "index.html"
+    },
+    {
+      "path": "/our-boxers",
+      "html": "our-boxers.html"
+    },
+    {
+      "path": "/litters",
+      "html": "litters.html"
+    },
+    {
+      "path": "/puppies",
+      "html": "puppies.html"
+    },
+    {
+      "path": "/gallery",
+      "html": "gallery.html"
+    },
+    {
+      "path": "/about",
+      "html": "about.html"
+    },
+    {
+      "path": "/boxer-art",
+      "html": "boxer-art.html"
+    },
+    {
+      "path": "/contact",
+      "html": "contact.html"
+    },
+    {
+      "path": "/privacy-policy",
+      "html": "privacy-policy.html"
+    },
+    {
+      "path": "/boxer-art/elysia-novas-delicate-gold-necklace",
+      "html": "boxer-art/elysia-novas-delicate-gold-necklace.html"
+    },
+    {
+      "path": "/boxer-art/eros-titan-in-a-classical-courtyard",
+      "html": "boxer-art/eros-titan-in-a-classical-courtyard.html"
+    },
+    {
+      "path": "/boxer-art/regal-canine-classical-terrace",
+      "html": "boxer-art/regal-canine-classical-terrace.html"
+    },
+    {
+      "path": "/boxer-art/the-noble-presence",
+      "html": "boxer-art/the-noble-presence.html"
+    },
+    {
+      "path": "/boxer-art/three-boxer-puppies-in-golden-warmth",
+      "html": "boxer-art/three-boxer-puppies-in-golden-warmth.html"
+    },
+    {
+      "path": "/boxer-art/regal-interior",
+      "html": "boxer-art/regal-interior.html"
+    },
+    {
+      "path": "/boxer-art/classical-garden-reverie",
+      "html": "boxer-art/classical-garden-reverie.html"
+    },
+    {
+      "path": "/boxer-art/sunlit-terrace",
+      "html": "boxer-art/sunlit-terrace.html"
+    },
+    {
+      "path": "/boxer-art/golden-garden-stride",
+      "html": "boxer-art/golden-garden-stride.html"
+    },
+    {
+      "path": "/boxer-art/noble-guardian",
+      "html": "boxer-art/noble-guardian.html"
+    },
+    {
+      "path": "/boxer-art/classical-puppy-portrait",
+      "html": "boxer-art/classical-puppy-portrait.html"
+    },
+    {
+      "path": "/boxer-art/blue-eyed-puppy-portrait",
+      "html": "boxer-art/blue-eyed-puppy-portrait.html"
+    },
+    {
+      "path": "/boxer-art/classical-regal-portrait",
+      "html": "boxer-art/classical-regal-portrait.html"
+    },
+    {
+      "path": "/boxer-art/classical-garden-portrait",
+      "html": "boxer-art/classical-garden-portrait.html"
+    },
+    {
+      "path": "/boxer-art/noble-boxer-dramatic-portrait",
+      "html": "boxer-art/noble-boxer-dramatic-portrait.html"
+    }
+  ],
+  "shared404": "404.html",
+  "commitInventory": {
+    "implementation": 69,
+    "conciseEvidence": 27,
+    "integrationReportAndManifest": 2,
+    "totalChangedPaths": 98,
+    "files": [
+      {
+        "status": "A",
+        "path": ".agents/skills/accessibility-audit/SKILL.md"
+      },
+      {
+        "status": "A",
+        "path": ".agents/skills/performance-audit/SKILL.md"
+      },
+      {
+        "status": "A",
+        "path": ".agents/skills/project-audit/SKILL.md"
+      },
+      {
+        "status": "A",
+        "path": ".agents/skills/seo-audit/SKILL.md"
+      },
+      {
+        "status": "M",
+        "path": ".gitignore"
+      },
+      {
+        "status": "A",
+        "path": "docs/consent-persistence-repair-2026-12-20.md"
+      },
+      {
+        "status": "A",
+        "path": "docs/final-release-readiness-2026-12-20.md"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18.md"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/build-status.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/lighthouse-config.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/lighthouse-summary.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/live-gallery-probe.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/live-headers.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/measure-local.mjs"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/measure.mjs"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/partial-local-summary.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-audit-2026-12-18/preservation-check.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19.md"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/after-medians.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/after-summary.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/basic-check.js"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/basic-check.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/before-medians.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/before-summary.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/lighthouse-config.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/measure.js"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/preservation.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/visual-after.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/performance-phase-4b-2026-12-19/visual-before.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/phase-4a-build-reliability-2026-12-19.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/phase-4a-build-reliability-2026-12-19.md"
+      },
+      {
+        "status": "A",
+        "path": "docs/PRIVATE_EVIDENCE.md"
+      },
+      {
+        "status": "A",
+        "path": "docs/release-integration-2026-12-20.json"
+      },
+      {
+        "status": "A",
+        "path": "docs/release-integration-2026-12-20.md"
+      },
+      {
+        "status": "M",
+        "path": "index.html"
+      },
+      {
+        "status": "M",
+        "path": "netlify.toml"
+      },
+      {
+        "status": "M",
+        "path": "package-lock.json"
+      },
+      {
+        "status": "M",
+        "path": "package.json"
+      },
+      {
+        "status": "A",
+        "path": "playwright.config.js"
+      },
+      {
+        "status": "A",
+        "path": "playwright.performance.config.js"
+      },
+      {
+        "status": "A",
+        "path": "playwright.prerender.config.js"
+      },
+      {
+        "status": "A",
+        "path": "playwright.seo.config.js"
+      },
+      {
+        "status": "D",
+        "path": "public/_redirects"
+      },
+      {
+        "status": "D",
+        "path": "public/sitemap.xml"
+      },
+      {
+        "status": "M",
+        "path": "README.md"
+      },
+      {
+        "status": "A",
+        "path": "scripts/artwork-assets-plugin.js"
+      },
+      {
+        "status": "A",
+        "path": "scripts/build.js"
+      },
+      {
+        "status": "A",
+        "path": "scripts/prerender-assets.js"
+      },
+      {
+        "status": "A",
+        "path": "scripts/prerender-visual.js"
+      },
+      {
+        "status": "A",
+        "path": "scripts/seo-build.js"
+      },
+      {
+        "status": "A",
+        "path": "scripts/seo-plugin.js"
+      },
+      {
+        "status": "M",
+        "path": "src/App.jsx"
+      },
+      {
+        "status": "A",
+        "path": "src/assets/Elysia Nova’s Delicate Gold Necklace.webp"
+      },
+      {
+        "status": "M",
+        "path": "src/components/analytics/Analytics.jsx"
+      },
+      {
+        "status": "A",
+        "path": "src/components/analytics/consent.js"
+      },
+      {
+        "status": "M",
+        "path": "src/components/analytics/CookieConsent.css"
+      },
+      {
+        "status": "M",
+        "path": "src/components/analytics/CookieConsent.jsx"
+      },
+      {
+        "status": "A",
+        "path": "src/components/calendar-context.js"
+      },
+      {
+        "status": "A",
+        "path": "src/components/CalendarProvider.jsx"
+      },
+      {
+        "status": "A",
+        "path": "src/components/ErrorBoundary.css"
+      },
+      {
+        "status": "A",
+        "path": "src/components/ErrorBoundary.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/components/forms/ContactForm.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/components/home/PuppyCard.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/components/layout/Header.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/components/layout/Layout.jsx"
+      },
+      {
+        "status": "A",
+        "path": "src/components/Lightbox.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/components/Meta.jsx"
+      },
+      {
+        "status": "A",
+        "path": "src/components/useCalendarDay.js"
+      },
+      {
+        "status": "A",
+        "path": "src/data/age.js"
+      },
+      {
+        "status": "A",
+        "path": "src/data/artworkRecords.js"
+      },
+      {
+        "status": "M",
+        "path": "src/data/artworks.js"
+      },
+      {
+        "status": "A",
+        "path": "src/entry-server.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/index.css"
+      },
+      {
+        "status": "M",
+        "path": "src/main.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/About.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/ArtworkDetail.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/BoxerArt.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/Contact.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/Gallery.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/Home.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/Litters.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/NotFound.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/OurBoxers.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/PrivacyPolicy.jsx"
+      },
+      {
+        "status": "M",
+        "path": "src/pages/Puppies.jsx"
+      },
+      {
+        "status": "A",
+        "path": "src/seo/routes.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/accessibility/accessibility.spec.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/accessibility/consent-persistence.spec.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/artwork-assets.test.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/asset-paths.test.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/consent.test.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/performance/assets.test.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/performance/delivery.spec.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/prerender/prerender.spec.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/prerender/prerender.test.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/seo/seo.spec.js"
+      },
+      {
+        "status": "A",
+        "path": "tests/seo/seo.test.js"
+      },
+      {
+        "status": "M",
+        "path": "vite.config.js"
+      }
+    ]
+  },
+  "networkActions": "Fetch only; no push or deployment"
+}
