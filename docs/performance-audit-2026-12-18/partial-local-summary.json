@@ -1,0 +1,38 @@
+[
+  {
+    "name": "home",
+    "url": "http://127.0.0.1:4178/",
+    "provenance": "Fully rendered route from FAILED partial build; not a production build",
+    "fetchTime": "2026-12-18T20:30:26.678Z",
+    "score": 0.89,
+    "modeledTTFB": 455,
+    "metrics": {
+      "first-contentful-paint": 2171.2820500000003,
+      "largest-contentful-paint": 3514.1367500000006,
+      "speed-index": 2171.2820500000003,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "server-response-time": 3.402,
+      "total-byte-weight": 1587196
+    },
+    "warnings": []
+  },
+  {
+    "name": "puppies",
+    "url": "http://127.0.0.1:4178/puppies",
+    "provenance": "Fully rendered route from FAILED partial build; not a production build",
+    "fetchTime": "2026-12-18T20:30:37.792Z",
+    "score": 0.84,
+    "modeledTTFB": 454,
+    "metrics": {
+      "first-contentful-paint": 2107.3264,
+      "largest-contentful-paint": 4132.3264,
+      "speed-index": 2107.3264,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.06439501243363115,
+      "server-response-time": 1.9329999999999998,
+      "total-byte-weight": 2783168
+    },
+    "warnings": []
+  }
+]

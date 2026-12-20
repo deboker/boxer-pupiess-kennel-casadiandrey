@@ -1,0 +1,1702 @@
+{
+  "timestamp": "2026-12-18T20:24:50.986Z",
+  "browser": "161.0.8219.4",
+  "node": "v22.17.1",
+  "hardware": {
+    "cpu": "Apple M4",
+    "logicalCpus": 10,
+    "memoryGiB": 24,
+    "os": "darwin 25.6.0"
+  },
+  "settings": {
+    "viewport": [
+      390,
+      844
+    ],
+    "dpr": 2,
+    "mobile": true,
+    "cpuSlowdown": 4,
+    "network": "unthrottled host connection",
+    "cache": "disabled",
+    "consent": "unset",
+    "blocked": [
+      "google-analytics.com",
+      "googletagmanager.com"
+    ],
+    "eventThresholdMs": 16
+  },
+  "elapsedMs": 4943,
+  "initial": {
+    "navigation": [
+      {
+        "name": "https://casa-di-andrey.com/gallery",
+        "entryType": "navigation",
+        "startTime": 0,
+        "duration": 858.7000000476837,
+        "navigationId": 891,
+        "initiatorType": "navigation",
+        "deliveryType": "",
+        "nextHopProtocol": "h2",
+        "renderBlockingStatus": "non-blocking",
+        "contentType": "text/html",
+        "contentEncoding": "br",
+        "workerStart": 0,
+        "workerRouterEvaluationStart": 0,
+        "workerCacheLookupStart": 0,
+        "workerMatchedRouterSource": "",
+        "workerFinalRouterSource": "",
+        "workerMatchedSourceType": "",
+        "workerFinalSourceType": "",
+        "redirectStart": 0,
+        "redirectEnd": 0,
+        "fetchStart": 0.10000002384185791,
+        "domainLookupStart": 2.9000000953674316,
+        "domainLookupEnd": 4.800000071525574,
+        "connectStart": 4.800000071525574,
+        "secureConnectionStart": 25,
+        "connectEnd": 233.30000007152557,
+        "requestStart": 233.70000004768372,
+        "responseStart": 398.5,
+        "firstInterimResponseStart": 0,
+        "finalResponseHeadersStart": 398.5,
+        "responseEnd": 399.5,
+        "transferSize": 1050,
+        "encodedBodySize": 750,
+        "decodedBodySize": 2328,
+        "responseStatus": 200,
+        "serverTiming": [],
+        "unloadEventStart": 0,
+        "unloadEventEnd": 0,
+        "domInteractive": 450.5,
+        "domContentLoadedEventStart": 849.7000000476837,
+        "domContentLoadedEventEnd": 849.7000000476837,
+        "domComplete": 858.7000000476837,
+        "loadEventStart": 858.7000000476837,
+        "loadEventEnd": 858.7000000476837,
+        "type": "navigate",
+        "redirectCount": 0,
+        "activationStart": 0,
+        "criticalCHRestart": 0,
+        "notRestoredReasons": null,
+        "confidence": {
+          "randomizedTriggerRate": 0.4994798,
+          "value": "high"
+        }
+      }
+    ],
+    "paints": [
+      {
+        "name": "first-paint",
+        "entryType": "paint",
+        "startTime": 860,
+        "duration": 0,
+        "navigationId": 891,
+        "paintTime": 857.9000000953674,
+        "presentationTime": 860
+      },
+      {
+        "name": "first-contentful-paint",
+        "entryType": "paint",
+        "startTime": 964,
+        "duration": 0,
+        "navigationId": 891,
+        "paintTime": 949.1000000238419,
+        "presentationTime": 964
+      }
+    ],
+    "observers": {
+      "lcp": [
+        {
+          "start": 964,
+          "duration": 0,
+          "name": "",
+          "element": "DIV",
+          "url": ""
+        },
+        {
+          "start": 1152,
+          "duration": 0,
+          "name": "",
+          "element": "P",
+          "url": ""
+        },
+        {
+          "start": 1808,
+          "duration": 0,
+          "name": "",
+          "element": "IMG",
+          "url": "https://casa-di-andrey.com/assets/491736440_3417355075068771_8053323267358177835_n-Bq2yyyfU.jpg"
+        }
+      ],
+      "shifts": [
+        {
+          "start": 1270.8000000715256,
+          "duration": 0,
+          "value": 0.016051288910710674,
+          "recentInput": true,
+          "name": ""
+        }
+      ],
+      "events": [],
+      "longTasks": []
+    },
+    "images": [
+      {
+        "src": "https://casa-di-andrey.com/assets/491736440_3417355075068771_8053323267358177835_n-Bq2yyyfU.jpg",
+        "natural": [
+          2048,
+          1365
+        ],
+        "displayed": [
+          355,
+          266
+        ],
+        "loading": "lazy",
+        "srcset": "",
+        "sizes": ""
+      },
+      {
+        "src": "https://casa-di-andrey.com/assets/1000082034-Bjv-gh44.jpg",
+        "natural": [
+          1536,
+          1196
+        ],
+        "displayed": [
+          355,
+          266
+        ],
+        "loading": "lazy",
+        "srcset": "",
+        "sizes": ""
+      },
+      {
+        "src": "https://casa-di-andrey.com/assets/adam_dblack_pose_fhotosuting-DKJebfNS.jpg",
+        "natural": [
+          2048,
+          1365
+        ],
+        "displayed": [
+          355,
+          266
+        ],
+        "loading": "lazy",
+        "srcset": "",
+        "sizes": ""
+      },
+      {
+        "src": "https://casa-di-andrey.com/assets/Daenerys_Khaleesi_Casa_di_Andrey_exsibition-CufJW2Si.webp",
+        "natural": [
+          1434,
+          1075
+        ],
+        "displayed": [
+          355,
+          266
+        ],
+        "loading": "lazy",
+        "srcset": "",
+        "sizes": ""
+      },
+      {
+        "src": "https://casa-di-andrey.com/assets/aria_adam_exsibition-BJcpv_Se.webp",
+        "natural": [
+          1536,
+          1152
+        ],
+        "displayed": [
+          355,
+          266
+        ],
+        "loading": "lazy",
+        "srcset": "",
+        "sizes": ""
+      },
+      {
+        "src": "https://casa-di-andrey.com/assets/aria_puppy-avontRTZ.webp",
+        "natural": [
+          1920,
+          1060
+        ],
+        "displayed": [
+          355,
+          266
+        ],
+        "loading": "lazy",
+        "srcset": "",
+        "sizes": ""
+      }
+    ],
+    "videos": [
+      {
+        "src": "https://casa-di-andrey.com/assets/egon_4_months-Bce2xJkd.mp4",
+        "preload": "none",
+        "readyState": 0,
+        "poster": "https://casa-di-andrey.com/assets/egon-four-months-preview-BTk5j7gk.webp"
+      },
+      {
+        "src": "https://casa-di-andrey.com/assets/aria_video_14.09.2024-DPH4Huqa.mp4",
+        "preload": "none",
+        "readyState": 0,
+        "poster": "https://casa-di-andrey.com/assets/aria-video-preview-TUOWdmG7.webp"
+      },
+      {
+        "src": "https://casa-di-andrey.com/assets/titan_nova_play-DpEpE17v.mp4",
+        "preload": "none",
+        "readyState": 0,
+        "poster": "https://casa-di-andrey.com/assets/titan-nova-play-preview-Dj3-idvp.webp"
+      },
+      {
+        "src": "https://casa-di-andrey.com/assets/nova-9-months-DeZGPiGA.mp4",
+        "preload": "none",
+        "readyState": 0,
+        "poster": "https://casa-di-andrey.com/assets/nova-nine-months-preview-zP4gbO0C.webp"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "boxicons",
+        "weight": "normal",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "600",
+        "status": "loaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "200",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "200",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "200",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "200",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "200",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "200",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "200",
+        "status": "loaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "400",
+        "status": "loaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "500",
+        "status": "loaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "600",
+        "status": "loaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "700",
+        "status": "unloaded"
+      },
+      {
+        "family": "Inter",
+        "weight": "700",
+        "status": "loaded"
+      }
+    ],
+    "prerendered": false
+  },
+  "observed": {
+    "observers": {
+      "lcp": [
+        {
+          "start": 964,
+          "duration": 0,
+          "name": "",
+          "element": "DIV",
+          "url": ""
+        },
+        {
+          "start": 1152,
+          "duration": 0,
+          "name": "",
+          "element": "P",
+          "url": ""
+        },
+        {
+          "start": 1808,
+          "duration": 0,
+          "name": "",
+          "element": "IMG",
+          "url": "https://casa-di-andrey.com/assets/491736440_3417355075068771_8053323267358177835_n-Bq2yyyfU.jpg"
+        }
+      ],
+      "shifts": [
+        {
+          "start": 1270.8000000715256,
+          "duration": 0,
+          "value": 0.016051288910710674,
+          "recentInput": true,
+          "name": ""
+        }
+      ],
+      "events": [
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4390.600000023842,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "mouseover"
+        },
+        {
+          "start": 4391.200000047684,
+          "duration": 40,
+          "interactionId": 6052,
+          "name": "pointerdown"
+        },
+        {
+          "start": 4391.200000047684,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "mousedown"
+        },
+        {
+          "start": 4391.300000071526,
+          "duration": 40,
+          "interactionId": 6052,
+          "name": "pointerup"
+        },
+        {
+          "start": 4391.300000071526,
+          "duration": 40,
+          "interactionId": 0,
+          "name": "mouseup"
+        },
+        {
+          "start": 4391.300000071526,
+          "duration": 40,
+          "interactionId": 6052,
+          "name": "click"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerout"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseout"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseover"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 6059,
+          "name": "pointerdown"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mousedown"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 6059,
+          "name": "pointerup"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseup"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 6059,
+          "name": "click"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4473.100000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseover"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerout"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerleave"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerleave"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerleave"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "mouseout"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "mouseover"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 6066,
+          "name": "pointerdown"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "mousedown"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 6066,
+          "name": "pointerup"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 0,
+          "name": "mouseup"
+        },
+        {
+          "start": 4506,
+          "duration": 24,
+          "interactionId": 6066,
+          "name": "click"
+        },
+        {
+          "start": 4538.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerout"
+        },
+        {
+          "start": 4538.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerleave"
+        },
+        {
+          "start": 4538.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4538.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4538.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseout"
+        },
+        {
+          "start": 4538.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseover"
+        },
+        {
+          "start": 4538.900000095367,
+          "duration": 16,
+          "interactionId": 6073,
+          "name": "pointerdown"
+        },
+        {
+          "start": 4538.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mousedown"
+        },
+        {
+          "start": 4539,
+          "duration": 16,
+          "interactionId": 6073,
+          "name": "pointerup"
+        },
+        {
+          "start": 4539,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseup"
+        },
+        {
+          "start": 4539,
+          "duration": 16,
+          "interactionId": 6073,
+          "name": "click"
+        },
+        {
+          "start": 4539,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4539,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseover"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerout"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerleave"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerleave"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerleave"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseout"
+        },
+        {
+          "start": 4572.800000071526,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseover"
+        },
+        {
+          "start": 4572.900000095367,
+          "duration": 16,
+          "interactionId": 6080,
+          "name": "pointerdown"
+        },
+        {
+          "start": 4572.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mousedown"
+        },
+        {
+          "start": 4572.900000095367,
+          "duration": 16,
+          "interactionId": 6080,
+          "name": "pointerup"
+        },
+        {
+          "start": 4572.900000095367,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseup"
+        },
+        {
+          "start": 4572.900000095367,
+          "duration": 16,
+          "interactionId": 6080,
+          "name": "click"
+        },
+        {
+          "start": 4606.600000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerout"
+        },
+        {
+          "start": 4606.600000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerleave"
+        },
+        {
+          "start": 4606.600000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4606.600000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerenter"
+        },
+        {
+          "start": 4606.600000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseout"
+        },
+        {
+          "start": 4606.600000023842,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseover"
+        },
+        {
+          "start": 4606.700000047684,
+          "duration": 16,
+          "interactionId": 6087,
+          "name": "pointerdown"
+        },
+        {
+          "start": 4606.700000047684,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mousedown"
+        },
+        {
+          "start": 4606.700000047684,
+          "duration": 16,
+          "interactionId": 6087,
+          "name": "pointerup"
+        },
+        {
+          "start": 4606.700000047684,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseup"
+        },
+        {
+          "start": 4606.700000047684,
+          "duration": 16,
+          "interactionId": 6087,
+          "name": "click"
+        },
+        {
+          "start": 4606.700000047684,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "pointerover"
+        },
+        {
+          "start": 4606.700000047684,
+          "duration": 16,
+          "interactionId": 0,
+          "name": "mouseover"
+        }
+      ],
+      "longTasks": []
+    },
+    "domNodes": 117,
+    "dialogs": 0
+  },
+  "actions": [
+    "open first gallery lightbox",
+    "close lightbox",
+    "open first gallery lightbox",
+    "close lightbox",
+    "open first gallery lightbox",
+    "close lightbox"
+  ],
+  "heapAfterForcedGC": {
+    "before": {
+      "usedSize": 3086288,
+      "totalSize": 3751936,
+      "embedderHeapUsedSize": 2569816,
+      "backingStorageSize": 656666
+    },
+    "after": {
+      "usedSize": 3520212,
+      "totalSize": 4014080,
+      "embedderHeapUsedSize": 2513048,
+      "backingStorageSize": 657589
+    }
+  },
+  "resources": [
+    {
+      "url": "https://casa-di-andrey.com/gallery",
+      "type": "Document",
+      "mimeType": "text/html",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "content-encoding": "br",
+        "content-length": "750",
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Fri, 18 Dec 2026 20:24:46 GMT",
+        "etag": "W/\"ed6c2b9c96cfb83fc5d413789484b2b9-ssl\"",
+        "server": "Netlify",
+        "strict-transport-security": "max-age=31536000",
+        "vary": "Accept-Encoding",
+        "x-nf-request-id": "01MA5D872H95F27X1RQHCSDE1D"
+      },
+      "transferredBytes": 1008
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/boxicons@2.0.7/css/boxicons.min.css",
+      "type": "Stylesheet",
+      "mimeType": "text/css",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "access-control-expose-headers": "*",
+        "content-encoding": "br",
+        "etag": "W/\"20ef-3d39204a750515ff\"",
+        "age": "318584",
+        "x-content-type-options": "nosniff",
+        "x-jsd-version-type": "version",
+        "alt-svc": "h3=\":443\";ma=86400,h3-29=\":443\";ma=86400,h3-27=\":443\";ma=86400",
+        "x-cache": "HIT",
+        "date": "Fri, 18 Dec 2026 20:24:46 GMT",
+        "content-type": "text/css; charset=utf-8",
+        "x-served-by": "cache-fra-eddf8230168-FRA",
+        "vary": "Accept-Encoding",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+        "timing-allow-origin": "*",
+        "cross-origin-resource-policy": "cross-origin",
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "content-length": "8431",
+        "x-jsd-version": "2.0.7"
+      },
+      "transferredBytes": 8865
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/index-CnyUBZDU.css",
+      "type": "Stylesheet",
+      "mimeType": "text/css",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "content-encoding": "br",
+        "etag": "W/\"1dac7e8830be1fd83eae5017e7e58b07-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "x-nf-request-id": "01MA5D87972DWJ5T067ZZJW78G",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:46 GMT",
+        "content-type": "text/css; charset=UTF-8",
+        "vary": "Accept-Encoding",
+        "server": "Netlify"
+      },
+      "transferredBytes": 8423
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/index-DRxIbv_U.js",
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "content-encoding": "br",
+        "etag": "W/\"ea39e2b809f19a55a2b6f6e844ec5075-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "x-nf-request-id": "01MA5D8791CES7C3NSXWYYE2EM",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:46 GMT",
+        "content-type": "application/javascript; charset=UTF-8",
+        "vary": "Accept-Encoding",
+        "server": "Netlify"
+      },
+      "transferredBytes": 90959
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@200;400;500;600;700&display=swap",
+      "type": "Stylesheet",
+      "mimeType": "text/css",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "content-encoding": "gzip",
+        "x-content-type-options": "nosniff",
+        "expires": "Fri, 18 Dec 2026 20:24:46 GMT",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "date": "Fri, 18 Dec 2026 20:24:46 GMT",
+        "content-type": "text/css; charset=utf-8",
+        "vary": "Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site",
+        "last-modified": "Fri, 18 Dec 2026 20:24:46 GMT",
+        "x-frame-options": "SAMEORIGIN",
+        "strict-transport-security": "max-age=31536000",
+        "link": "<https://fonts.gstatic.com>; rel=preconnect; crossorigin",
+        "cache-control": "private, max-age=86400, stale-while-revalidate=604800",
+        "timing-allow-origin": "*",
+        "cross-origin-opener-policy": "same-origin-allow-popups",
+        "cross-origin-resource-policy": "cross-origin",
+        "access-control-allow-origin": "*",
+        "x-xss-protection": "0",
+        "server": "ESF"
+      },
+      "transferredBytes": 1461
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/CASADIANDREY-logo-BB9vyTmA.svg",
+      "type": "Image",
+      "mimeType": "image/svg+xml",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "content-encoding": "br",
+        "etag": "W/\"6a4813b2e51478ed22dfe333be21d584-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "x-nf-request-id": "01MA5D87Q7TRFX21160THP7AST",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/svg+xml",
+        "vary": "Accept-Encoding",
+        "server": "Netlify"
+      },
+      "transferredBytes": 90427
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/491736440_3417355075068771_8053323267358177835_n-DN30fO_4.js",
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"5be3b68e59cbdbc72dfe196f995e8e01-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "197",
+        "x-nf-request-id": "01MA5D87Q7J7DNKDS815E94ED4",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "application/javascript; charset=UTF-8",
+        "server": "Netlify"
+      },
+      "transferredBytes": 283
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/Meta-CkhSdtrX.js",
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "content-encoding": "br",
+        "etag": "W/\"350a2b64d30cc269c6535a44e0b3ae32-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "418",
+        "x-nf-request-id": "01MA5D87Q7S7B3A48B56MW1BRJ",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "application/javascript; charset=UTF-8",
+        "vary": "Accept-Encoding",
+        "server": "Netlify"
+      },
+      "transferredBytes": 508
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2",
+      "type": "Font",
+      "mimeType": "font/woff2",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "age": "85692",
+        "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+        "x-content-type-options": "nosniff",
+        "expires": "Fri, 17 Dec 2027 20:36:35 GMT",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "date": "Thu, 17 Dec 2026 20:36:35 GMT",
+        "last-modified": "Mon, 07 Dec 2026 20:08:51 GMT",
+        "content-type": "font/woff2",
+        "cache-control": "public, max-age=31536000",
+        "timing-allow-origin": "*",
+        "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+        "cross-origin-resource-policy": "cross-origin",
+        "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "content-length": "48260",
+        "x-xss-protection": "0",
+        "server": "sffe"
+      },
+      "transferredBytes": 48810
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2",
+      "type": "Font",
+      "mimeType": "font/woff2",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "age": "83459",
+        "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+        "x-content-type-options": "nosniff",
+        "expires": "Fri, 17 Dec 2027 21:13:48 GMT",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "date": "Thu, 17 Dec 2026 21:13:48 GMT",
+        "last-modified": "Mon, 08 Sep 2025 17:59:35 GMT",
+        "content-type": "font/woff2",
+        "cache-control": "public, max-age=31536000",
+        "timing-allow-origin": "*",
+        "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+        "cross-origin-resource-policy": "cross-origin",
+        "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "content-length": "37776",
+        "x-xss-protection": "0",
+        "server": "sffe"
+      },
+      "transferredBytes": 37911
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/Gallery-BG2cFEYs.js",
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "content-encoding": "br",
+        "etag": "W/\"cef6df9e345044e97c341af0327e5235-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "x-nf-request-id": "01MA5D87PXKEBYY5XC3P216C5V",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "application/javascript; charset=UTF-8",
+        "vary": "Accept-Encoding",
+        "server": "Netlify"
+      },
+      "transferredBytes": 1524
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/aria_puppy-BetZ1-cV.js",
+      "type": "Script",
+      "mimeType": "application/javascript",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"63750f8aa6b75b080bc7c26f70490283-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "56",
+        "x-nf-request-id": "01MA5D87Q7PAMSV2WPGAYK2GWX",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "application/javascript; charset=UTF-8",
+        "server": "Netlify"
+      },
+      "transferredBytes": 141
+    },
+    {
+      "url": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJMYXllcl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIwIDAgMjQgMjQiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDI1NSAyNTU7IiB4bWw6c3BhY2U9InByZXNlcnZlIiBmaWxsPSJXaW5kb3ciPgo8Zz4KCTxjaXJjbGUgY3g9IjEyIiBjeT0iNiIgcj0iMiIvPgoJPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMiIvPgoJPGNpcmNsZSBjeD0iMTIiIGN5PSIxOCIgcj0iMiIvPgo8L2c+Cjwvc3ZnPgo=",
+      "type": "Image",
+      "mimeType": "image/svg+xml",
+      "status": 200,
+      "protocol": "data",
+      "headers": {
+        "Content-Type": "image/svg+xml"
+      },
+      "transferredBytes": 0
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/CASADIANDREY-logo-BB9vyTmA.svg",
+      "type": "Image",
+      "mimeType": "image/svg+xml",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "content-encoding": "br",
+        "etag": "W/\"6a4813b2e51478ed22dfe333be21d584-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "90217",
+        "x-nf-request-id": "01MA5D87ZTMYHB7VX1STGRNSGV",
+        "cache-status": "\"Netlify Edge\"; hit; ttl=31536000",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/svg+xml",
+        "vary": "Accept-Encoding",
+        "server": "Netlify"
+      },
+      "transferredBytes": 90369
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTggNXYxNGwxMS03eiIvPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgo8L3N2Zz4K",
+      "type": "Image",
+      "mimeType": "image/svg+xml",
+      "status": 200,
+      "protocol": "data",
+      "headers": {
+        "Content-Type": "image/svg+xml"
+      },
+      "transferredBytes": 0
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTE2LjUgMTJjMC0xLjc3LTEuMDItMy4yOS0yLjUtNC4wM3YyLjIxbDIuNDUgMi40NWMuMDMtLjIuMDUtLjQxLjA1LS42M3ptMi41IDBjMCAuOTQtLjIgMS44Mi0uNTQgMi42NGwxLjUxIDEuNTFDMjAuNjMgMTQuOTEgMjEgMTMuNSAyMSAxMmMwLTQuMjgtMi45OS03Ljg2LTctOC43N3YyLjA2YzIuODkuODYgNSAzLjU0IDUgNi43MXpNNC4yNyAzTDMgNC4yNyA3LjczIDlIM3Y2aDRsNSA1di02LjczbDQuMjUgNC4yNWMtLjY3LjUyLTEuNDIuOTMtMi4yNSAxLjE4djIuMDZjMS4zOC0uMzEgMi42My0uOTUgMy42OS0xLjgxTDE5LjczIDIxIDIxIDE5LjczbC05LTlMNC4yNyAzek0xMiA0TDkuOTEgNi4wOSAxMiA4LjE4VjR6Ii8+CiAgICA8cGF0aCBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+Cjwvc3ZnPgo=",
+      "type": "Image",
+      "mimeType": "image/svg+xml",
+      "status": 200,
+      "protocol": "data",
+      "headers": {
+        "Content-Type": "image/svg+xml"
+      },
+      "transferredBytes": 0
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSJXaW5kb3ciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogICAgPHBhdGggZD0iTTcgMTRINXY1aDV2LTJIN3YtM3ptLTItNGgyVjdoM1Y1SDV2NXptMTIgN2gtM3YyaDV2LTVoLTJ2M3pNMTQgNXYyaDN2M2gyVjVoLTV6Ii8+Cjwvc3ZnPgo=",
+      "type": "Image",
+      "mimeType": "image/svg+xml",
+      "status": 200,
+      "protocol": "data",
+      "headers": {
+        "Content-Type": "image/svg+xml"
+      },
+      "transferredBytes": 0
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/nova-nine-months-preview-zP4gbO0C.webp",
+      "type": "Image",
+      "mimeType": "image/webp",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"9949e6828cc5cff7e4685ae92c184db8-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "81074",
+        "x-nf-request-id": "01MA5D8804RNG57707YRN554VM",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/webp",
+        "server": "Netlify"
+      },
+      "transferredBytes": 81224
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/egon-four-months-preview-BTk5j7gk.webp",
+      "type": "Image",
+      "mimeType": "image/webp",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"c62365d10bac7e62b063aa01c5583f61-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "51626",
+        "x-nf-request-id": "01MA5D8804J2YAHFT6HTMK8AAA",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/webp",
+        "server": "Netlify"
+      },
+      "transferredBytes": 51749
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/aria-video-preview-TUOWdmG7.webp",
+      "type": "Image",
+      "mimeType": "image/webp",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"aec3bff866b0ee28f178e8e6a9d21438-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "90078",
+        "x-nf-request-id": "01MA5D8804S935NWQEJGBY7251",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/webp",
+        "server": "Netlify"
+      },
+      "transferredBytes": 90228
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/titan-nova-play-preview-Dj3-idvp.webp",
+      "type": "Image",
+      "mimeType": "image/webp",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"e2d436927a28d16250919bd3a4621065-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "71468",
+        "x-nf-request-id": "01MA5D880555W96KBFAJJNKP2G",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/webp",
+        "server": "Netlify"
+      },
+      "transferredBytes": 71600
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/aria_adam_exsibition-BJcpv_Se.webp",
+      "type": "Image",
+      "mimeType": "image/webp",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"165c925db219e60ed5371bd22b61bd2d-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "344448",
+        "x-nf-request-id": "01MA5D8823ZRYC1Z8VAZNA2VRB",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/webp",
+        "server": "Netlify"
+      },
+      "transferredBytes": 344770
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/adam_dblack_pose_fhotosuting-DKJebfNS.jpg",
+      "type": "Image",
+      "mimeType": "image/jpeg",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"325aef5e41699bb264082534cc5aa954-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "184494",
+        "x-nf-request-id": "01MA5D8823XQ33NQ67WH4ZY100",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/jpeg",
+        "server": "Netlify"
+      },
+      "transferredBytes": 184717
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/aria_puppy-avontRTZ.webp",
+      "type": "Image",
+      "mimeType": "image/webp",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"458094ed1414fc8417e7c0607519b31f-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "480728",
+        "x-nf-request-id": "01MA5D882496K9WWJ2ZJ3QP8DR",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/webp",
+        "server": "Netlify"
+      },
+      "transferredBytes": 481113
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/Daenerys_Khaleesi_Casa_di_Andrey_exsibition-CufJW2Si.webp",
+      "type": "Image",
+      "mimeType": "image/webp",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"0d85c556ccd82d77acd52683362ee312-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "298792",
+        "x-nf-request-id": "01MA5D8824PV6AH9Z856FDCT8J",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/webp",
+        "server": "Netlify"
+      },
+      "transferredBytes": 299078
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/491736440_3417355075068771_8053323267358177835_n-Bq2yyyfU.jpg",
+      "type": "Image",
+      "mimeType": "image/jpeg",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"ccd0cef3cf37336dce7fa31fc6d5af50-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "349343",
+        "x-nf-request-id": "01MA5D8823RNSVF4K67Z4M743G",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/jpeg",
+        "server": "Netlify"
+      },
+      "transferredBytes": 349716
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/1000082034-Bjv-gh44.jpg",
+      "type": "Image",
+      "mimeType": "image/jpeg",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"e19a0be280b1a3410173e521f33a22e7-ssl\"",
+        "age": "0",
+        "accept-ranges": "bytes",
+        "content-length": "230461",
+        "x-nf-request-id": "01MA5D8823HPX656BCEH317QW9",
+        "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200; stored",
+        "date": "Fri, 18 Dec 2026 20:24:47 GMT",
+        "content-type": "image/jpeg",
+        "server": "Netlify"
+      },
+      "transferredBytes": 230712
+    },
+    {
+      "url": "https://casa-di-andrey.com/assets/491736440_3417355075068771_8053323267358177835_n-Bq2yyyfU.jpg",
+      "type": "Image",
+      "mimeType": "image/jpeg",
+      "status": 200,
+      "protocol": "h2",
+      "headers": {
+        "strict-transport-security": "max-age=31536000",
+        "cache-control": "public,max-age=0,must-revalidate",
+        "etag": "\"ccd0cef3cf37336dce7fa31fc6d5af50-ssl\"",
+        "age": "3",
+        "accept-ranges": "bytes",
+        "content-length": "349343",
+        "x-nf-request-id": "01MA5D8B5D3243GWFQEMM07G73",
+        "cache-status": "\"Netlify Edge\"; hit; ttl=31535997",
+        "date": "Fri, 18 Dec 2026 20:24:50 GMT",
+        "content-type": "image/jpeg",
+        "server": "Netlify"
+      },
+      "transferredBytes": 349656
+    }
+  ],
+  "errors": []
+}

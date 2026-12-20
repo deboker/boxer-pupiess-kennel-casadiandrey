@@ -1,0 +1,13 @@
+{
+  "changedExistingFiles": [
+    "index.html",
+    "package.json",
+    "scripts/prerender-visual.js",
+    "scripts/seo-plugin.js"
+  ],
+  "missingExistingFiles": [],
+  "preservedExistingFileCount": 203,
+  "skillsPreserved": true,
+  "allExistingTestsPreserved": true,
+  "allSourceMediaAndComponentsPreserved": true
+}

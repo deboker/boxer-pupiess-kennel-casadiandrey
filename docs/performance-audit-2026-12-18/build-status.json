@@ -1,0 +1,107 @@
+{
+  "recordedAt": "2026-12-18T20:29:20.780Z",
+  "command": "npm run build",
+  "exitCode": 1,
+  "routes": 24,
+  "artworks": 15,
+  "error": "ENOENT in scripts/build.js:32 checking percent-encoded Elysia Nova’s Delicate Gold Necklace asset pathname as a filesystem name",
+  "partialRouteStatus": [
+    {
+      "path": "/",
+      "prerendered": true
+    },
+    {
+      "path": "/our-boxers",
+      "prerendered": true
+    },
+    {
+      "path": "/litters",
+      "prerendered": true
+    },
+    {
+      "path": "/puppies",
+      "prerendered": true
+    },
+    {
+      "path": "/gallery",
+      "prerendered": true
+    },
+    {
+      "path": "/about",
+      "prerendered": true
+    },
+    {
+      "path": "/boxer-art",
+      "prerendered": false
+    },
+    {
+      "path": "/contact",
+      "prerendered": false
+    },
+    {
+      "path": "/privacy-policy",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/elysia-novas-delicate-gold-necklace",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/eros-titan-in-a-classical-courtyard",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/regal-canine-classical-terrace",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/the-noble-presence",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/three-boxer-puppies-in-golden-warmth",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/regal-interior",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/classical-garden-reverie",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/sunlit-terrace",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/golden-garden-stride",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/noble-guardian",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/classical-puppy-portrait",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/blue-eyed-puppy-portrait",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/classical-regal-portrait",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/classical-garden-portrait",
+      "prerendered": false
+    },
+    {
+      "path": "/boxer-art/noble-boxer-dramatic-portrait",
+      "prerendered": false
+    }
+  ],
+  "deployable": false
+}

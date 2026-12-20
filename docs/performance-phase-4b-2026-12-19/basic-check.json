@@ -1,0 +1,86 @@
+{
+  "measuredAt": "2026-12-19T12:43:25.318Z",
+  "throttling": "none; local smoke sample only",
+  "results": [
+    {
+      "path": "/",
+      "errors": [],
+      "metrics": {
+        "domContentLoadedMs": 218.29999995231628,
+        "loadMs": 405.5,
+        "paints": [
+          {
+            "name": "first-paint",
+            "ms": 296
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 296
+          }
+        ],
+        "resourceCount": 16,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "path": "/contact",
+      "errors": [],
+      "metrics": {
+        "domContentLoadedMs": 154.20000004768372,
+        "loadMs": 341.39999997615814,
+        "paints": [
+          {
+            "name": "first-paint",
+            "ms": 184
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 184
+          }
+        ],
+        "resourceCount": 7,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "path": "/boxer-art/the-noble-presence",
+      "errors": [],
+      "metrics": {
+        "domContentLoadedMs": 164.20000004768372,
+        "loadMs": 396.8000000715256,
+        "paints": [
+          {
+            "name": "first-paint",
+            "ms": 212
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 212
+          }
+        ],
+        "resourceCount": 9,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "path": "/puppies",
+      "errors": [],
+      "metrics": {
+        "domContentLoadedMs": 179.10000002384186,
+        "loadMs": 405.2999999523163,
+        "paints": [
+          {
+            "name": "first-paint",
+            "ms": 220
+          },
+          {
+            "name": "first-contentful-paint",
+            "ms": 220
+          }
+        ],
+        "resourceCount": 23,
+        "horizontalOverflow": false
+      }
+    }
+  ]
+}

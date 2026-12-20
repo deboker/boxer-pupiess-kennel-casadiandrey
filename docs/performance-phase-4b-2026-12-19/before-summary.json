@@ -1,0 +1,290 @@
+{
+  "phase": "before",
+  "host": {
+    "cpu": "Apple M4",
+    "cores": 10,
+    "memoryGiB": 24,
+    "node": "v22.17.1"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "fetchTime": "2026-12-19T11:32:28.691Z",
+      "score": 89,
+      "metrics": {
+        "first-contentful-paint": 2169.2036500000004,
+        "largest-contentful-paint": 3509.1727500000006,
+        "speed-index": 2169.2036500000004,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0,
+        "server-response-time": 2.768,
+        "total-byte-weight": 1587503
+      },
+      "warnings": [],
+      "lcp": {
+        "type": "list",
+        "items": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "node",
+                "valueType": "node",
+                "label": "Element"
+              }
+            ],
+            "items": [
+              {
+                "node": {
+                  "type": "node",
+                  "lhId": "page-0-IMG",
+                  "path": "1,HTML,1,BODY,2,DIV,3,DIV,2,MAIN,0,SECTION,0,IMG",
+                  "selector": "div#top > main#main-content > section#meeting > img",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 760,
+                    "left": 0,
+                    "right": 390,
+                    "width": 390,
+                    "height": 760
+                  },
+                  "snippet": "<img src=\"/assets/banner_aria_puppy-Bc0MJpse.webp\" alt=\"Casa di Andrey German Boxer dogs\">",
+                  "nodeLabel": "Casa di Andrey German Boxer dogs"
+                }
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "phase",
+                "valueType": "text",
+                "label": "Phase"
+              },
+              {
+                "key": "percent",
+                "valueType": "text",
+                "label": "% of LCP"
+              },
+              {
+                "key": "timing",
+                "valueType": "ms",
+                "label": "Timing"
+              }
+            ],
+            "items": [
+              {
+                "phase": "TTFB",
+                "timing": 454.23455,
+                "percent": "13%"
+              },
+              {
+                "phase": "Load Delay",
+                "timing": 0,
+                "percent": "0%"
+              },
+              {
+                "phase": "Load Time",
+                "timing": 0,
+                "percent": "0%"
+              },
+              {
+                "phase": "Render Delay",
+                "timing": 3054.9382000000005,
+                "percent": "87%"
+              }
+            ]
+          }
+        ]
+      },
+      "lighthouseVersion": "12.8.2"
+    },
+    {
+      "run": 2,
+      "fetchTime": "2026-12-19T11:32:39.546Z",
+      "score": 88,
+      "metrics": {
+        "first-contentful-paint": 2114.9772000000003,
+        "largest-contentful-paint": 3549.7158000000004,
+        "speed-index": 2114.9772000000003,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0,
+        "server-response-time": 1.3050000000000002,
+        "total-byte-weight": 1587497
+      },
+      "warnings": [],
+      "lcp": {
+        "type": "list",
+        "items": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "node",
+                "valueType": "node",
+                "label": "Element"
+              }
+            ],
+            "items": [
+              {
+                "node": {
+                  "type": "node",
+                  "lhId": "page-0-IMG",
+                  "path": "1,HTML,1,BODY,2,DIV,3,DIV,2,MAIN,0,SECTION,0,IMG",
+                  "selector": "div#top > main#main-content > section#meeting > img",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 760,
+                    "left": 0,
+                    "right": 390,
+                    "width": 390,
+                    "height": 760
+                  },
+                  "snippet": "<img src=\"/assets/banner_aria_puppy-Bc0MJpse.webp\" alt=\"Casa di Andrey German Boxer dogs\">",
+                  "nodeLabel": "Casa di Andrey German Boxer dogs"
+                }
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "phase",
+                "valueType": "text",
+                "label": "Phase"
+              },
+              {
+                "key": "percent",
+                "valueType": "text",
+                "label": "% of LCP"
+              },
+              {
+                "key": "timing",
+                "valueType": "ms",
+                "label": "Timing"
+              }
+            ],
+            "items": [
+              {
+                "phase": "TTFB",
+                "timing": 453.4924,
+                "percent": "13%"
+              },
+              {
+                "phase": "Load Delay",
+                "timing": 0,
+                "percent": "0%"
+              },
+              {
+                "phase": "Load Time",
+                "timing": 0,
+                "percent": "0%"
+              },
+              {
+                "phase": "Render Delay",
+                "timing": 3096.2234000000003,
+                "percent": "87%"
+              }
+            ]
+          }
+        ]
+      },
+      "lighthouseVersion": "12.8.2"
+    },
+    {
+      "run": 3,
+      "fetchTime": "2026-12-19T11:32:50.277Z",
+      "score": 88,
+      "metrics": {
+        "first-contentful-paint": 2123.05075,
+        "largest-contentful-paint": 3563.8261250000005,
+        "speed-index": 2123.05075,
+        "total-blocking-time": 0,
+        "cumulative-layout-shift": 0,
+        "server-response-time": 1.3719999999999999,
+        "total-byte-weight": 1587499
+      },
+      "warnings": [],
+      "lcp": {
+        "type": "list",
+        "items": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "node",
+                "valueType": "node",
+                "label": "Element"
+              }
+            ],
+            "items": [
+              {
+                "node": {
+                  "type": "node",
+                  "lhId": "page-0-IMG",
+                  "path": "1,HTML,1,BODY,2,DIV,3,DIV,2,MAIN,0,SECTION,0,IMG",
+                  "selector": "div#top > main#main-content > section#meeting > img",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 760,
+                    "left": 0,
+                    "right": 390,
+                    "width": 390,
+                    "height": 760
+                  },
+                  "snippet": "<img src=\"/assets/banner_aria_puppy-Bc0MJpse.webp\" alt=\"Casa di Andrey German Boxer dogs\">",
+                  "nodeLabel": "Casa di Andrey German Boxer dogs"
+                }
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "phase",
+                "valueType": "text",
+                "label": "Phase"
+              },
+              {
+                "key": "percent",
+                "valueType": "text",
+                "label": "% of LCP"
+              },
+              {
+                "key": "timing",
+                "valueType": "ms",
+                "label": "Timing"
+              }
+            ],
+            "items": [
+              {
+                "phase": "TTFB",
+                "timing": 454.85025,
+                "percent": "13%"
+              },
+              {
+                "phase": "Load Delay",
+                "timing": 0,
+                "percent": "0%"
+              },
+              {
+                "phase": "Load Time",
+                "timing": 0,
+                "percent": "0%"
+              },
+              {
+                "phase": "Render Delay",
+                "timing": 3108.9758750000005,
+                "percent": "87%"
+              }
+            ]
+          }
+        ]
+      },
+      "lighthouseVersion": "12.8.2"
+    }
+  ]
+}
