@@ -1,3 +1,5 @@
+import useCalendarDay from "../components/useCalendarDay.js";
+import { calculateAge } from "../data/age.js";
 import { Link } from "react-router-dom";
 import Meta from "../components/Meta";
 import ariaImage from "../assets/aria_08.01.2024.webp";
@@ -6,36 +8,13 @@ import litterAMeetingImage from "../assets/cartier&free.jpg";
 import litterEMeetingImage from "../assets/aria-vlajko-meet-new.webp";
 import elysiaPoster from "../assets/nova_cda_portret.webp";
 
-const calculateAge = (birthDate) => {
-  if (!birthDate) return null;
-
-  const today = new Date();
-  let years = today.getFullYear() - birthDate.getFullYear();
-  let months = today.getMonth() - birthDate.getMonth();
-
-  if (today.getDate() < birthDate.getDate()) {
-    months -= 1;
-  }
-
-  if (months < 0) {
-    years -= 1;
-    months += 12;
-  }
-
-  const parts = [];
-  if (years > 0) parts.push(`${years} ${years === 1 ? "year" : "years"}`);
-  if (months > 0) parts.push(`${months} ${months === 1 ? "month" : "months"}`);
-
-  return parts.length > 0 ? parts.join(" ") : "Less than 1 month";
-};
-
 const dogs = [
   {
     name: "Aria Casa di Andrey",
     role: "In our kennel",
     litter: "Litter A",
     born: "18 December 2022",
-    birthDate: new Date(2022, 11, 18),
+    birthDate: "2022-12-18",
     breed: "German Boxer",
     image: ariaImage,
     alt: "Aria Casa di Andrey Boxer portrait",
@@ -65,7 +44,7 @@ const dogs = [
     role: "In our kennel",
     litter: "Litter E",
     born: "26 February 2026",
-    birthDate: new Date(2026, 1, 26),
+    birthDate: "2026-02-26",
     breed: "German Boxer",
     video: elysiaVideo,
     alt: "Elysia Nova Casa di Andrey Boxer portrait",
@@ -87,13 +66,10 @@ const dogs = [
 ];
 
 export default function OurBoxers() {
+  const day = useCalendarDay();
   return (
     <>
-      <Meta
-        title="Our Boxers"
-        description="Meet the Casa di Andrey Boxers currently presented on the website, including Aria and Elysia Nova."
-        path="/our-boxers"
-      />
+      <Meta />
       <section className="page-hero">
         <p className="eyebrow">Our Dogs</p>
         <h1>The Boxers living the Casa di Andrey story.</h1>
@@ -135,7 +111,7 @@ export default function OurBoxers() {
                 {dog.birthDate && (
                   <span>
                     <strong>Age</strong>
-                    {calculateAge(dog.birthDate)}
+                    {calculateAge(dog.birthDate, day)}
                   </span>
                 )}
                 {dog.breed && (

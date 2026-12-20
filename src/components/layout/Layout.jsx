@@ -70,8 +70,14 @@ export default function Layout() {
 
   return (
     <div id="top" className={isHome ? "site site--home" : "site"}>
+      <a className="skip-link" href="#main-content" onClick={(event) => {
+        event.preventDefault();
+        const main = document.getElementById("main-content");
+        main?.focus({ preventScroll: true });
+        main?.scrollIntoView({ block: "start", behavior: "instant" });
+      }}>Skip to main content</a>
       <Header isHome={isHome} />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Outlet />
       </main>
       <Footer />

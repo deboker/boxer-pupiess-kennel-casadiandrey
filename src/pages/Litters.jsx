@@ -9,11 +9,7 @@ export default function Litters() {
 
   return (
     <>
-      <Meta
-        title="Litters"
-        description="Casa di Andrey litter information, current Litter E details, update videos, and puppy links."
-        path="/litters"
-      />
+      <Meta />
       <section className="page-hero">
         <p className="eyebrow">Litters</p>
         <h1>Current litter information</h1>

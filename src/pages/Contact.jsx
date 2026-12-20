@@ -5,11 +5,7 @@ import { socialLinks } from "../data/socialLinks";
 export default function Contact() {
   return (
     <>
-      <Meta
-        title="Contact"
-        description="Contact Casa di Andrey about puppies, future litters, Boxer information, photos, videos, and reservation next steps."
-        path="/contact"
-      />
+      <Meta />
       <section className="page-hero">
         <p className="eyebrow">Contact</p>
         <h1>Write to Casa di Andrey.</h1>

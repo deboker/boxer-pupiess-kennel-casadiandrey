@@ -1,61 +1,59 @@
 import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
+import { artworks } from "../data/artworks.js";
+import { routeMetadata, SITE_URL } from "../seo/routes.js";
 
-const SITE_URL = "https://casa-di-andrey.com";
-const DEFAULT_IMAGE = `${SITE_URL}/aria_puppy.webp`;
-
-export default function Meta({
-  title,
-  description,
-  path = "/",
-  image = DEFAULT_IMAGE,
-}) {
-  const fullTitle = title.includes("Casa di Andrey")
-    ? title
-    : `${title} | Casa di Andrey`;
-  const canonicalPath = path === "/" ? "" : path;
-  const canonical = `${SITE_URL}${canonicalPath}`;
+export default function Meta() {
+  const { pathname } = useLocation();
+  const metadata = routeMetadata(pathname);
+  const imagePath = metadata.page === "ArtworkDetail"
+    ? artworks.find((artwork) => `/boxer-art/${artwork.slug}` === metadata.path).image
+    : metadata.image;
+  const image = new URL(imagePath, SITE_URL).href;
 
   useEffect(() => {
-    document.title = fullTitle;
-    setMeta("description", description);
-    setLink("canonical", canonical);
-    setProperty("og:title", fullTitle);
-    setProperty("og:description", description);
-    setProperty("og:url", canonical);
-    setProperty("og:type", "website");
-    setProperty("og:image", image);
-    setMeta("twitter:image", image);
-  }, [canonical, description, fullTitle, image]);
+    document.title = metadata.title;
+    const names = {
+      description: metadata.description,
+      robots: metadata.robots,
+      "twitter:card": "summary_large_image",
+      "twitter:title": metadata.title,
+      "twitter:description": metadata.description,
+      "twitter:image": image,
+      "twitter:image:alt": metadata.imageAlt,
+    };
+    const properties = {
+      "og:title": metadata.title,
+      "og:description": metadata.description,
+      "og:url": metadata.canonical ?? `${SITE_URL}/404`,
+      "og:type": "website",
+      "og:site_name": "Casa di Andrey",
+      "og:image": image,
+      "og:image:alt": metadata.imageAlt,
+    };
+    for (const [name, content] of Object.entries(names)) setTag("name", name, content);
+    for (const [property, content] of Object.entries(properties)) setTag("property", property, content);
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!metadata.canonical) canonical?.remove();
+    else {
+      if (!canonical) {
+        canonical = document.createElement("link");
+        canonical.rel = "canonical";
+        document.head.appendChild(canonical);
+      }
+      canonical.href = metadata.canonical;
+    }
+  }, [metadata, image]);
 
   return null;
 }
 
-function setMeta(name, content) {
-  let tag = document.querySelector(`meta[name="${name}"]`);
+function setTag(attribute, key, content) {
+  let tag = document.querySelector(`meta[${attribute}="${key}"]`);
   if (!tag) {
     tag = document.createElement("meta");
-    tag.setAttribute("name", name);
+    tag.setAttribute(attribute, key);
     document.head.appendChild(tag);
   }
   tag.setAttribute("content", content);
-}
-
-function setProperty(property, content) {
-  let tag = document.querySelector(`meta[property="${property}"]`);
-  if (!tag) {
-    tag = document.createElement("meta");
-    tag.setAttribute("property", property);
-    document.head.appendChild(tag);
-  }
-  tag.setAttribute("content", content);
-}
-
-function setLink(rel, href) {
-  let tag = document.querySelector(`link[rel="${rel}"]`);
-  if (!tag) {
-    tag = document.createElement("link");
-    tag.setAttribute("rel", rel);
-    document.head.appendChild(tag);
-  }
-  tag.setAttribute("href", href);
 }

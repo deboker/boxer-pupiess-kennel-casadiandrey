@@ -1,7 +1,8 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { FaImage, FaVideo } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import Meta from "../components/Meta";
+import Lightbox from "../components/Lightbox";
 import PuppyCard from "../components/home/PuppyCard";
 import puppyMeetingImage from "../assets/aria-vlajko-meet-new.webp";
 import erosTitanGrassImage from "../assets/eros_titan_gras_relax.jpg";
@@ -125,26 +126,9 @@ export default function Puppies() {
     },
   ];
 
-  useEffect(() => {
-    if (!selectedImage) return undefined;
-
-    const handleKeyDown = (event) => {
-      if (event.key === "Escape") {
-        setSelectedImage(null);
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [selectedImage]);
-
   return (
     <>
-      <Meta
-        title="Puppies"
-        description="Current Casa di Andrey puppy availability, puppy videos, notes, and reservation contact information."
-        path="/puppies"
-      />
+      <Meta />
       <section className="page-hero">
         <p className="eyebrow">Puppies</p>
         <h1>Current Casa di Andrey puppies</h1>
@@ -191,7 +175,7 @@ export default function Puppies() {
                 key={image.src}
                 style={{ aspectRatio: "1 / 1" }}
                 onClick={() => setSelectedImage(image)}
-                aria-label={`Open larger view: ${image.alt}`}
+                aria-label={`Open larger view: ${image.alt}${image.date ? `, ${image.date}` : ""}`}
               >
                 <span
                   className="puppy-available-gallery__type"
@@ -225,24 +209,14 @@ export default function Puppies() {
       )}
 
       {selectedImage && (
-        <div
-          className="image-lightbox"
-          role="dialog"
-          aria-modal="true"
-          aria-label={selectedImage.alt}
-          onClick={() => setSelectedImage(null)}
+        <Lightbox
+          label={selectedImage.alt}
+          onClose={() => setSelectedImage(null)}
         >
-          <button
-            className="image-lightbox__close"
-            type="button"
-            onClick={() => setSelectedImage(null)}
-            aria-label="Close image"
-          >
-            Close
-          </button>
           {selectedImage.type === "video" ? (
             <video
               src={selectedImage.src}
+              aria-label={selectedImage.alt}
               controls
               autoPlay
               playsInline
@@ -257,7 +231,7 @@ export default function Puppies() {
               onClick={(event) => event.stopPropagation()}
             />
           )}
-        </div>
+        </Lightbox>
       )}
 
       <section className="section puppy-updates-highlight" id="available">
@@ -268,7 +242,7 @@ export default function Puppies() {
             A gallery-style look at what already happened: the puppies at 8
             weeks old, growing beautifully and ready for their next chapter.
           </p>
-          <div className="status-badge-list" aria-label="Puppy status options">
+          <div className="status-badge-list" role="group" aria-label="Puppy status options">
             <span className="status-badge status-badge--available">
               Available
             </span>

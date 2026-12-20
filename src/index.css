@@ -86,6 +86,8 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: var(--header-clearance, 90px);
+  scroll-padding-bottom: var(--cookie-clearance, 0px);
   background: var(--color-background);
   color: var(--color-text);
   font-family: var(--font-body);
@@ -93,6 +95,7 @@ html {
 
 body {
   margin: 0;
+  padding-bottom: var(--cookie-clearance, 0px);
   min-width: 320px;
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.5), transparent 420px),
@@ -146,6 +149,12 @@ h3 {
   letter-spacing: 0;
 }
 
+h1,
+h2,
+h3 {
+  overflow-wrap: anywhere;
+}
+
 h1 {
   font-size: clamp(4rem, 12vw, 6rem);
 }
@@ -185,6 +194,39 @@ li {
 
 .hidden {
   display: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: var(--space-page);
+  z-index: 10000;
+  padding: 0.75rem 1rem;
+  background: var(--color-accent-dark);
+  color: #fff;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+  outline: 2px solid var(--color-accent-dark);
+  outline-offset: 3px;
+}
+
+#main-content:focus {
+  outline: none;
 }
 
 .hero__content .eyebrow {
@@ -235,6 +277,7 @@ li {
   margin: 0 auto;
   padding: 0.5rem var(--space-page);
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
@@ -271,6 +314,8 @@ li {
 
 .site-nav {
   display: flex;
+  flex-wrap: wrap;
+  min-width: 0;
   align-items: center;
   gap: clamp(0.8rem, 2vw, 1.5rem);
   font-size: 0.88rem;
@@ -389,6 +434,12 @@ li {
 
 .reveal-on-scroll.is-visible {
   animation: reveal-up 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal-on-scroll:focus-within {
+  opacity: 1;
+  transform: none;
+  animation: none;
 }
 
 .preview-item.reveal-on-scroll:nth-child(2).is-visible,
@@ -872,13 +923,13 @@ a.preview-item:hover {
       rgba(154, 99, 61, 0.18),
       transparent 42%
     );
-  animation: available-card-glow 3.8s ease-in-out infinite;
+  animation: available-card-glow 3.8s ease-in-out 1;
 }
 
 .preview-item--available.reveal-on-scroll.is-visible {
   animation:
     reveal-up 520ms cubic-bezier(0.22, 1, 0.36, 1) both,
-    available-card-glow 3.8s ease-in-out 540ms infinite;
+    available-card-glow 3.8s ease-in-out 540ms 1;
 }
 
 .preview-item--available::before {
@@ -893,7 +944,7 @@ a.preview-item:hover {
     transparent 68%
   );
   transform: translateX(-120%);
-  animation: card-sheen 4.6s ease-in-out infinite;
+  animation: card-sheen 4.6s ease-in-out 1;
 }
 
 @keyframes card-sheen {
@@ -933,11 +984,11 @@ a.preview-item:hover {
   -webkit-background-clip: text;
   background-clip: text;
   font-size: 0.86rem;
-  animation: gold-shimmer 1.85s ease-in-out infinite;
+  animation: gold-shimmer 1.85s ease-in-out 1;
 }
 
 .preview-item--available h3 {
-  animation: available-name-glow 2.9s ease-in-out infinite;
+  animation: available-name-glow 2.9s ease-in-out 1;
 }
 
 .philosophy-band,
@@ -1198,6 +1249,13 @@ a.preview-item:hover {
   position: fixed;
   inset: 0;
   z-index: 100;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  color: var(--color-background);
   display: grid;
   place-items: center;
   padding: clamp(1rem, 4vw, 3rem);
@@ -1205,6 +1263,20 @@ a.preview-item:hover {
     radial-gradient(circle at center, rgba(154, 99, 61, 0.18), transparent 42%),
     rgba(18, 15, 13, 0.9);
   cursor: zoom-out;
+}
+
+.image-lightbox:not([open]) {
+  display: none;
+}
+
+.image-lightbox::backdrop {
+  background: transparent;
+}
+
+.image-lightbox button:focus-visible,
+.image-lightbox video:focus-visible {
+  outline: 3px solid #e7c98f;
+  outline-offset: 4px;
 }
 
 .image-lightbox img,
@@ -1548,7 +1620,7 @@ a.preview-item:hover {
 .form-field input,
 .form-field textarea {
   width: 100%;
-  border: 1px solid var(--color-border);
+  border: 1px solid #8b7b6c;
   border-radius: var(--radius-sm);
   background: #fbfaf8;
   color: var(--color-text);
@@ -1562,6 +1634,27 @@ a.preview-item:hover {
 .error-text {
   color: #a13d2d;
   font-size: 0.85rem;
+}
+
+.form-error-summary {
+  padding: 1rem;
+  border: 1px solid #a13d2d;
+  border-radius: var(--radius-sm);
+}
+
+.form-error-summary h3 {
+  font-size: 1.3rem;
+}
+
+.form-error-summary a {
+  color: var(--color-accent-dark);
+  text-decoration: underline;
+}
+
+.form-error-summary:focus,
+.contact-success:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
 }
 
 .contact-form .button:disabled {
@@ -1588,6 +1681,10 @@ a.preview-item:hover {
   background: var(--color-dark);
   color: #fff;
   padding: clamp(3rem, 6vw, 5rem) var(--space-page) 1.25rem;
+}
+
+.site-footer .eyebrow {
+  color: rgba(255, 255, 255, 0.76);
 }
 
 .site-footer__inner {
@@ -1883,6 +1980,10 @@ a.preview-item:hover {
 
 .boxer-art-featured__content {
   color: #fffaf4;
+}
+
+.boxer-art-featured .boxer-art-eyebrow {
+  color: #e7c98f;
 }
 
 .boxer-art-featured__content
@@ -2200,6 +2301,10 @@ a.preview-item:hover {
   gap: 1rem;
 }
 
+.boxer-art-detail-hero .boxer-art-kicker {
+  color: var(--color-accent-dark);
+}
+
 .boxer-art-detail-hero h1 {
   color: #171312;
   font-size: clamp(3rem, 7vw, 6.8rem);
@@ -2393,10 +2498,13 @@ a.preview-item:hover {
   *::before,
   *::after {
     animation: none !important;
-    opacity: 1 !important;
-    transform: none !important;
     scroll-behavior: auto !important;
     transition: none !important;
+  }
+
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
   }
 }
 
@@ -2407,7 +2515,9 @@ a.preview-item:hover {
 
   .site-nav {
     position: fixed;
-    inset: 73px var(--space-page) auto;
+    inset: calc(var(--header-clearance, 89px) - 16px) var(--space-page) auto;
+    max-height: calc(100dvh - var(--header-clearance, 89px) - 1rem);
+    overflow-y: auto;
     display: grid;
     gap: 0;
     padding: 1rem;
@@ -2417,6 +2527,7 @@ a.preview-item:hover {
     box-shadow: var(--shadow-soft);
     transform: translateY(-12px);
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
     transition:
       opacity var(--transition),
@@ -2425,6 +2536,7 @@ a.preview-item:hover {
 
   .site-nav--open {
     opacity: 1;
+    visibility: visible;
     transform: translateY(0);
     pointer-events: auto;
   }

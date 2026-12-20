@@ -38,11 +38,7 @@ const collectionValues = [
 export default function BoxerArt() {
   return (
     <div className="boxer-art-page">
-      <Meta
-        title="Boxer Art"
-        description="The Casa di Andrey Art Collection presents existing fine-art Boxer artworks created from original Casa di Andrey photographs."
-        path="/boxer-art"
-      />
+      <Meta />
 
       <section className="boxer-art-hero">
         <ArtDecoration variant="brush" className="art-decoration--hero" />

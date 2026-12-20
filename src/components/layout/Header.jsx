@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
+import { Link, NavLink, useLocation } from "react-router-dom";
+import { routeMetadata, notFoundMetadata } from "../../seo/routes.js";
 import Logo from "../../assets/CASADIANDREY-logo.svg";
 import LogoWhite from "../../assets/CASADIANDREYWHITE-logo.svg";
 import { kennelInfo } from "../../data/kennel";
@@ -18,6 +19,37 @@ const navigation = [
 export default function Header({ isHome }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const toggleRef = useRef(null);
+  const headerRef = useRef(null);
+  const location = useLocation();
+
+  useEffect(() => {
+    const media = window.matchMedia("(max-width: 980px)");
+    const resetMenu = () => setIsMenuOpen(false);
+    media.addEventListener("change", resetMenu);
+    return () => media.removeEventListener("change", resetMenu);
+  }, []);
+
+  useEffect(() => {
+    const header = headerRef.current;
+    const measure = () => {
+      document.documentElement.style.setProperty(
+        "--header-clearance", `${header.getBoundingClientRect().height + 16}px`,
+      );
+    };
+    const observer = new ResizeObserver(measure);
+    observer.observe(header);
+    measure();
+    return () => {
+      observer.disconnect();
+      document.documentElement.style.removeProperty("--header-clearance");
+    };
+  }, []);
+
+  useEffect(() => {
+    const closeOnNavigation = () => setIsMenuOpen(false);
+    closeOnNavigation();
+  }, [location.key]);
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 24);
@@ -36,6 +68,18 @@ export default function Header({ isHome }) {
 
   return (
     <header
+      ref={headerRef}
+      onBlur={(event) => {
+        if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) {
+          setIsMenuOpen(false);
+        }
+      }}
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && isMenuOpen) {
+          setIsMenuOpen(false);
+          toggleRef.current?.focus();
+        }
+      }}
       className={`site-header ${isHome ? "site-header--home" : ""} ${
         isScrolled || isMenuOpen ? "site-header--solid" : ""
       }`}
@@ -50,6 +94,7 @@ export default function Header({ isHome }) {
         </Link>
 
         <button
+          ref={toggleRef}
           className={`menu-toggle ${isMenuOpen ? "menu-toggle--open" : ""}`}
           type="button"
           aria-label={isMenuOpen ? "Close navigation" : "Open navigation"}
@@ -74,7 +119,8 @@ export default function Header({ isHome }) {
               to={item.to}
               onClick={closeMenu}
               key={item.to}
-              end={item.to === "/"}
+              caseSensitive
+              end={item.to === "/" || routeMetadata(location.pathname) === notFoundMetadata}
             >
               {item.label}
             </NavLink>

@@ -5,3 +5,8 @@
 [build.environment]
   NODE_VERSION = "22.17.1"
   NPM_VERSION = "10.9.2"
+
+# Keep the existing slashless canonical URLs. Explicit generated rewrites serve
+# trailing-slash deep links too, without relying on host Pretty URL processing.
+[build.processing.html]
+  pretty_urls = false
